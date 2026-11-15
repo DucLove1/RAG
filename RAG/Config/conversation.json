@@ -12,7 +12,7 @@
     },
     "Compaction": {
       "Provider": "Groq",
-      "Model": "",
+      "Model": "openai/gpt-oss-20b",
       "ThinkingLevel": "Low",
       "MaxOutputTokens": 1200,
       "MaxInputTurns": 200,

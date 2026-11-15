@@ -14,6 +14,15 @@ namespace RAG.Class.Config
     {
         public bool Enabled { get; set; } = true;
 
+        /// <summary>
+        /// Trần độ dài mà prompt nhắm tới cho phần chữ người chơi đọc được. TÁCH khỏi
+        /// <c>MaxOutputTokens</c> của provider: trần đó đã được nới rộng để chừa chỗ cho token suy nghĩ
+        /// của model reasoning (hết trần khi đang nghĩ thì câu trả lời rỗng), nên không còn phản ánh
+        /// độ dài câu thoại NPC mong muốn.
+        /// </summary>
+        [Range(1, int.MaxValue)]
+        public int TargetTokens { get; set; } = 400;
+
         /// <summary>{0} = ngân sách token, {1} = số từ ước lượng.</summary>
         public string InstructionTemplate { get; set; } = string.Empty;
 
@@ -84,15 +93,15 @@ namespace RAG.Class.Config
         public AnswerLengthConfig AnswerLength { get; set; } = new();
 
         /// <summary>
-        /// Dựng câu chỉ thị rút gọn từ trần token của provider đang dùng. Trả về chuỗi rỗng khi
-        /// tắt hoặc chưa khai template, nên prompt giữ nguyên y như trước khi có tính năng này.
+        /// Dựng câu chỉ thị rút gọn từ <see cref="AnswerLengthConfig.TargetTokens"/>. Trả về chuỗi
+        /// rỗng khi tắt hoặc chưa khai template, nên prompt giữ nguyên y như trước khi có tính năng này.
         /// </summary>
-        public string BuildLengthInstruction(int maxOutputTokens)
+        public string BuildLengthInstruction()
         {
             if (!AnswerLength.Enabled || string.IsNullOrWhiteSpace(AnswerLength.InstructionTemplate))
                 return string.Empty;
 
-            var budget = Math.Max(1, (int)(maxOutputTokens * AnswerLength.SafetyRatio));
+            var budget = Math.Max(1, (int)(AnswerLength.TargetTokens * AnswerLength.SafetyRatio));
             var words = Math.Max(1, (int)(budget * AnswerLength.WordsPerToken));
 
             return string.Format(AnswerLength.InstructionTemplate, budget, words);

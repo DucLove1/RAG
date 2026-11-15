@@ -7,6 +7,7 @@ namespace RAG.Class.Routing
     /// <param name="Threshold">Ngưỡng cosine đã giải; chiến lược không chấm điểm thì bỏ qua.</param>
     /// <param name="Provider">Provider riêng cho câu trả lời không truy hồi; <c>null</c> thì dùng provider mặc định của pipeline.</param>
     /// <param name="Model">Model riêng cho câu trả lời không truy hồi; <c>null</c> thì dùng model mặc định của provider đã chọn.</param>
+    /// <param name="ThinkingLevel">Mức suy nghĩ riêng cho câu trả lời không truy hồi; <c>null</c> thì không gửi.</param>
     public sealed record ResolvedRoute(
         string Name,
         string Description,
@@ -16,7 +17,8 @@ namespace RAG.Class.Routing
         IReadOnlyList<string> Utterances,
         string? FixedReply = null,
         LlmProviderKey? Provider = null,
-        string? Model = null);
+        string? Model = null,
+        LlmThinkingLevel? ThinkingLevel = null);
 
     /// <summary>
     /// Luật "route nào dùng được, và prompt của nó là gì" — dùng chung cho mọi chiến lược định tuyến.
@@ -50,8 +52,8 @@ namespace RAG.Class.Routing
                         route.Name);
                 }
 
-                // Template mặc định có câu "không có ngữ cảnh thì trả lời không biết", vốn phản tác
-                // dụng trên nhánh trả lời thẳng — nhưng vẫn tốt hơn là không có system prompt nào.
+                // Template mặc định viết cho nhánh CÓ ngữ cảnh (nhắc tới "ký ức" mà nhánh trả lời
+                // thẳng không đưa vào) — nhưng vẫn tốt hơn là không có system prompt nào.
                 var systemTemplate = string.IsNullOrWhiteSpace(route.SystemPromptTemplate)
                     ? promptConfig.AnswerSystemTemplate
                     : route.SystemPromptTemplate;
@@ -69,7 +71,8 @@ namespace RAG.Class.Routing
                     utterances,
                     string.IsNullOrWhiteSpace(route.FixedReply) ? null : route.FixedReply,
                     route.Provider,
-                    string.IsNullOrWhiteSpace(route.Model) ? null : route.Model));
+                    string.IsNullOrWhiteSpace(route.Model) ? null : route.Model,
+                    route.ThinkingLevel));
             }
 
             return resolved;

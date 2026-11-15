@@ -235,8 +235,8 @@ namespace RAG.Class.Config
 
         /// <summary>
         /// System prompt riêng cho câu trả lời không có ngữ cảnh; {0} = tên NPC, {1} = tính cách NPC.
-        /// Bỏ trống thì dùng Prompts:AnswerSystemTemplate — nhưng lưu ý template mặc định có câu
-        /// "nếu không có ngữ cảnh thì trả lời không biết", vốn phản tác dụng trên nhánh này.
+        /// Bỏ trống thì dùng Prompts:AnswerSystemTemplate — nhưng lưu ý template mặc định viết cho
+        /// nhánh CÓ ngữ cảnh ("ký ức của NPC"), nên nó nhắc tới ký ức mà nhánh này không đưa vào.
         /// Dấu ngoặc nhọn literal phải escape thành {{ }} vì template đi qua string.Format.
         /// </summary>
         public string SystemPromptTemplate { get; set; } = string.Empty;
@@ -265,6 +265,14 @@ namespace RAG.Class.Config
         /// cũng bỏ trống).
         /// </summary>
         public string? Model { get; set; }
+
+        /// <summary>
+        /// Mức suy nghĩ riêng cho route này. Bỏ trống thì KHÔNG gửi (theo quy tắc của
+        /// <see cref="RAG.Class.Dto.LlmRequestOptions"/>), model chạy theo mặc định của nhà cung cấp —
+        /// với gpt-oss đó là mức Medium. Route khai <see cref="Model"/> nên khai luôn mức này, kẻo câu
+        /// trả lời một dòng lại tốn token suy nghĩ như câu hỏi RAG.
+        /// </summary>
+        public LlmThinkingLevel? ThinkingLevel { get; set; }
     }
 
     /// <summary>

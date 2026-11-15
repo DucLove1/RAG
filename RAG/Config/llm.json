@@ -9,16 +9,16 @@
     "StreamInteractionsPath": "interactions?alt=sse",
     "StreamTimeoutSeconds": 120,
     "Temperature": 0.5,
-    "MaxOutputTokens": 400,
+    "MaxOutputTokens": 1200,
     "ThinkingLevel": "Minimal",
     "ServiceUnavailableRetries": 1,
     "ServiceUnavailableRetryDelayMs": 300
   },
   "GROQ": {
-    "Model": "openai/gpt-oss-20b",
+    "Model": "openai/gpt-oss-120b",
     "StreamTimeoutSeconds": 120,
     "Temperature": 0.5,
-    "MaxOutputTokens": 400,
+    "MaxOutputTokens": 1200,
     "ReasoningEffort": "Medium"
   },
   "EmbeddingModel": {

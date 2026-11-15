@@ -1,4 +1,5 @@
 using RAG.Class.Constants;
+using RAG.Class.Dto;
 
 namespace RAG.Interface
 {
@@ -29,6 +30,9 @@ namespace RAG.Interface
     /// Model riêng cho câu trả lời không truy hồi của route này; <c>null</c> thì dùng model mặc
     /// định của <see cref="Provider"/> đã chọn (hoặc của provider mặc định nếu cả hai đều bỏ trống).
     /// </param>
+    /// <param name="ThinkingLevel">
+    /// Mức suy nghĩ riêng cho câu trả lời không truy hồi của route này; <c>null</c> thì không gửi.
+    /// </param>
     public sealed record RouteMatch(
         string Name,
         double? Score,
@@ -36,8 +40,16 @@ namespace RAG.Interface
         string UserPromptTemplate,
         string? FixedReply = null,
         LlmProviderKey? Provider = null,
-        string? Model = null)
+        string? Model = null,
+        LlmThinkingLevel? ThinkingLevel = null)
     {
+        /// <summary>
+        /// Tuỳ chọn gọi LLM của route; <c>null</c> khi route không khai gì, để provider dùng cấu hình
+        /// mặc định của nó. Gom một chỗ để đường thường và đường stream không lệch nhau.
+        /// </summary>
+        public LlmRequestOptions? BuildRequestOptions() =>
+            Model is null && ThinkingLevel is null ? null : new LlmRequestOptions(Model, ThinkingLevel);
+
         /// <param name="lengthInstruction">
         /// Chỉ thị độ dài đã render sẵn, nối vào cuối system prompt. Nhận chuỗi đã render để tầng
         /// định tuyến không phải biết tới LLM provider hay ngân sách token của nó.

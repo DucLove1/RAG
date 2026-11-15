@@ -25,7 +25,6 @@ namespace RAG.Class.Answering
     /// </summary>
     public sealed class AskStreamPipeline : IAskStreamService
     {
-        private readonly ILLMProvider _llmProvider;
         private readonly ILLMStreamProvider _llmStreamProvider;
         private readonly ILlmProviderResolver _llmProviderResolver;
         private readonly IEmbeddingProvider _embeddingProvider;
@@ -35,13 +34,7 @@ namespace RAG.Class.Answering
         private readonly IConversationFormatter _conversationFormatter;
         private readonly PromptConfig _promptConfig;
 
-        /// <param name="llmProvider">
-        /// CHỈ để đọc <see cref="ILLMProvider.MaxOutputTokens"/>. Ngân sách token là thuộc tính của
-        /// provider chứ không phải của cách gọi, nên nó không được nhân bản sang
-        /// <see cref="ILLMStreamProvider"/>. Hai tham số này giải ra CÙNG một instance.
-        /// </param>
-        public AskStreamPipeline(ILLMProvider llmProvider,
-                                 ILLMStreamProvider llmStreamProvider,
+        public AskStreamPipeline(ILLMStreamProvider llmStreamProvider,
                                  ILlmProviderResolver llmProviderResolver,
                                  IEmbeddingProvider embeddingProvider,
                                  IAskContextBuilder contextBuilder,
@@ -51,7 +44,6 @@ namespace RAG.Class.Answering
                                  IOptions<PromptConfig> promptConfig)
         {
             _conversationFormatter = conversationFormatter;
-            _llmProvider = llmProvider;
             _llmStreamProvider = llmStreamProvider;
             _llmProviderResolver = llmProviderResolver;
             _embeddingProvider = embeddingProvider;
@@ -74,7 +66,7 @@ namespace RAG.Class.Answering
 
             var normalizedQuestion = await _queryNormalizer.NormalizeAsync(question, history, cancellationToken);
             var route = await _semanticRouter.RouteAsync(normalizedQuestion, cancellationToken);
-            var lengthInstruction = _promptConfig.BuildLengthInstruction(_llmProvider.MaxOutputTokens);
+            var lengthInstruction = _promptConfig.BuildLengthInstruction();
 
             // NHÁNH 1 — tán gẫu. Khớp route nghĩa là câu này KHÔNG hỏi nội dung game.
             if (route is not null)
@@ -94,12 +86,11 @@ namespace RAG.Class.Answering
                 var routedStreamProvider = route.Provider is { } key
                     ? _llmProviderResolver.ResolveStream(key)
                     : _llmStreamProvider;
-                var routedOptions = route.Model is null ? null : new LlmRequestOptions(route.Model);
 
                 var routedStream = routedStreamProvider.AskStreamAsync(
                     route.BuildSystemPrompt(npcName, npcSystem, lengthInstruction),
                     _conversationFormatter.PrependToAnswerPrompt(history, route.BuildUserPrompt(normalizedQuestion)),
-                    routedOptions,
+                    route.BuildRequestOptions(),
                     cancellationToken);
 
                 await foreach (var chunk in routedStream.WithCancellation(cancellationToken))

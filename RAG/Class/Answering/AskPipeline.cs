@@ -61,9 +61,9 @@ namespace RAG.Class.Answering
             // Không route nào khớp (null) thì mặc định đi đường truy hồi.
             var route = await _semanticRouter.RouteAsync(normalizedQuestion, cancellationToken);
 
-            // Ngân sách token hỏi thẳng provider đang được inject (chính là provider chọn theo
-            // LLM:Provider), nên con số trong prompt luôn đúng bằng con số API sẽ cắt.
-            var lengthInstruction = _promptConfig.BuildLengthInstruction(_llmProvider.MaxOutputTokens);
+            // Ngân sách độ dài lấy từ Prompts:AnswerLength:TargetTokens, không phải trần token của
+            // provider: trần đó chừa thêm chỗ cho token suy nghĩ nên lớn hơn độ dài mong muốn.
+            var lengthInstruction = _promptConfig.BuildLengthInstruction();
 
             // Khớp route nghĩa là câu này KHÔNG hỏi nội dung game (chào hỏi, cảm ơn, tạm biệt, ngoài
             // phạm vi), nên trả lời mà không truy hồi.
@@ -105,12 +105,11 @@ namespace RAG.Class.Answering
                                                          CancellationToken cancellationToken)
         {
             var provider = route.Provider is { } key ? _llmProviderResolver.Resolve(key) : _llmProvider;
-            var options = route.Model is null ? null : new LlmRequestOptions(route.Model);
 
             return provider.AskAsync(
                 route.BuildSystemPrompt(npcName, npcSystem, lengthInstruction),
                 _conversationFormatter.PrependToAnswerPrompt(history, route.BuildUserPrompt(question)),
-                options,
+                route.BuildRequestOptions(),
                 cancellationToken);
         }
 

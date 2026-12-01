@@ -18,7 +18,22 @@ namespace RAG.Interface
     /// <c>null</c> khi dòng không có tiền tố — nghĩa là luôn hiển thị, bất kể request có gửi
     /// stage gì.
     /// </param>
-    public sealed record TextSegment(string Text, int? Ordinal, string? Stage = null);
+    /// <param name="FactId">
+    /// Mã sự thật lấy từ tiền tố <c>[fact:...]</c> ở đầu dòng gốc; <c>null</c> khi dòng không gắn mã.
+    /// </param>
+    /// <param name="ClaimId">
+    /// Mã lời đồn hoặc nhận định lấy từ tiền tố <c>[claim:...]</c>; <c>null</c> khi dòng không gắn mã.
+    /// </param>
+    /// <param name="UnlockKey">
+    /// Khóa mở lấy từ tiền tố <c>[mo:...]</c>: dòng chỉ được hé lộ khi người chơi đã thỏa điều kiện của khóa.
+    /// <c>null</c> khi dòng không gắn khóa — nghĩa là không có điều kiện hội thoại nào.
+    /// </param>
+    public sealed record TextSegment(string Text,
+                                     int? Ordinal,
+                                     string? Stage = null,
+                                     string? FactId = null,
+                                     string? ClaimId = null,
+                                     string? UnlockKey = null);
 
     /// <summary>
     /// Cắt một văn bản dài thành các đoạn để nhúng.

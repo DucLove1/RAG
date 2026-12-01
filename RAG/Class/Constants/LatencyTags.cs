@@ -25,6 +25,12 @@ namespace RAG.Class.Constants
 
         /// <summary>Số cạnh đồ thị trả về (trước khi cắt theo ngân sách ký tự của prompt).</summary>
         public const string Edges = "edges";
+
+        /// <summary>Số khóa mở đã thỏa ở lượt này. Chỉ ghi khi có lọc theo khóa.</summary>
+        public const string Unlocked = "unlocked";
+
+        /// <summary>Số khóa mở NHỜ CHÍNH câu này — những dòng của chúng được đưa thẳng vào prompt.</summary>
+        public const string NewlyUnlocked = "newlyUnlocked";
     }
 
     /// <summary>

@@ -46,5 +46,17 @@ namespace RAG.Class.Constants
         /// </para>
         /// </summary>
         public const string Negated = "phu_dinh";
+
+        /// <summary>
+        /// Các khóa mở của những dòng nguồn (<c>nguon_chunk</c>) mà node hoặc cạnh này tựa vào — siêu dữ liệu để
+        /// tra cứu thẳng trên Neo4j (<c>MATCH ()-[r]-&gt;() WHERE 'jack-gio' IN r.mo_khoa</c>).
+        /// <para>
+        /// KHÔNG dùng để lọc: quyền nhìn thấy vẫn tính từ <see cref="SourceChunks"/> qua tập mã chưa hé lộ của
+        /// <c>GraphScope</c>, nên luật <c>any</c>/<c>all</c> áp cho khóa mở y như cho stage. Một node có hai dòng
+        /// nguồn, một dòng gắn khóa và một dòng tự do, vẫn hiện từ đầu — đúng nghĩa, vì NPC đã biết nó qua dòng tự do.
+        /// Bộ kiểm dữ liệu buộc giá trị này khớp với corpus, nên nó không thể nói sai về dòng nguồn.
+        /// </para>
+        /// </summary>
+        public const string UnlockKeys = "mo_khoa";
     }
 }

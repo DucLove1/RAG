@@ -17,6 +17,9 @@ namespace RAG.Class.Config
         /// <summary>Dữ liệu đồ thị viết tay không hợp lệ (400).</summary>
         public string GraphDataInvalidTitle { get; set; } = string.Empty;
 
+        /// <summary>Corpus vi phạm luật của chính nó, ví dụ luật khóa mở (400). Danh sách vi phạm nằm trong Detail.</summary>
+        public string CorpusDataInvalidTitle { get; set; } = string.Empty;
+
         /// <summary>Thao tác quản trị đồ thị đang tắt (404).</summary>
         public string GraphAdminDisabledTitle { get; set; } = string.Empty;
 

@@ -212,6 +212,10 @@ namespace RAG.Class.Graph
 
             properties[GraphProperties.SourceChunks] = entity.ChunkCodes.ToList();
 
+            // Ghi trên MỌI node, kể cả danh sách rỗng, cùng lý do với phu_dinh: MERGE không xóa thuộc tính, nên
+            // ghi có điều kiện thì một node từng có dòng nguồn gắn khóa sẽ giữ mãi mo_khoa cũ.
+            properties[GraphProperties.UnlockKeys] = entity.UnlockKeys.ToList();
+
             if (entity.Aliases.Count > 0)
                 properties[GraphProperties.Aliases] = entity.Aliases.ToList();
 
@@ -230,6 +234,7 @@ namespace RAG.Class.Graph
 
             properties[GraphProperties.Status] = relationship.Status;
             properties[GraphProperties.SourceChunks] = relationship.ChunkCodes.ToList();
+            properties[GraphProperties.UnlockKeys] = relationship.UnlockKeys.ToList();
 
             // Ghi phu_dinh trên MỌI cạnh, kể cả khi false. Ghi có điều kiện thì một cạnh từng phủ
             // định mà nay không còn sẽ giữ lại `phu_dinh: true` cũ — MERGE không xóa thuộc tính, và

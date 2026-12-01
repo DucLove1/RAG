@@ -103,7 +103,7 @@ namespace RAG.Class.Answering
             var questionEmbedding = await _embeddingProvider.GetEmbeddingsAsync(normalizedQuestion, cancellationToken);
 
             var context = await _contextBuilder.BuildAsync(
-                npcName, normalizedQuestion, questionEmbedding, topK, stage, cancellationToken);
+                npcName, normalizedQuestion, questionEmbedding, topK, stage, history, cancellationToken);
 
             // Không có sự kiện nào phát trước mảnh văn bản đầu tiên, và đó là có chủ đích. Tầng ghi
             // ra dây không gửi một byte nào — kể cả header — trước khi sự kiện đầu về tay nó; nên

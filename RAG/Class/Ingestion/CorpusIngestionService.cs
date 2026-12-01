@@ -41,6 +41,16 @@ namespace RAG.Class.Ingestion
 
         public async Task<CorpusIngestionReport> IngestCorpusAsync(CancellationToken cancellationToken = default)
         {
+            // Kiểm luật khóa mở TRƯỚC khi nhúng: một khóa hỏng không làm gì ném ra cả, nó chỉ khóa vĩnh viễn một
+            // dòng tri thức. Chặn ở đây thì lỗi hiện ra đúng lúc người ta bấm nạp, và không tốn lượt nhúng nào.
+            var violations = UnlockRuleValidator.Validate(await PreviewAsync(cancellationToken: cancellationToken));
+
+            if (violations.Count > 0)
+            {
+                throw new CorpusDataInvalidException(
+                    string.Join(ViolationSeparator, violations.Prepend(InvalidCorpusMessage)), violations);
+            }
+
             var files = CorpusFiles();
 
             var streams = new List<Stream>(files.Count);
@@ -109,10 +119,19 @@ namespace RAG.Class.Ingestion
                             .Select(segment => new CorpusChunkPreview(
                                 segment.Ordinal is { } ordinal ? ChunkCodes.Build(entry.DocId, ordinal) : string.Empty,
                                 segment.Text,
-                                segment.Stage))
-                            .ToList()))
+                                segment.Stage,
+                                segment.FactId,
+                                segment.ClaimId,
+                                segment.UnlockKey))
+                            .ToList(),
+                    UnlockRuleParser.Parse(entry.DocId, entry.Content.Metadata)))
                 .ToList();
         }
+
+        private const string InvalidCorpusMessage =
+            "Corpus vi phạm luật khóa mở; chưa nhúng hay ghi điểm nào vào kho vector. Sửa các dòng sau rồi nạp lại:";
+
+        private const string ViolationSeparator = "\n - ";
 
         /// <summary>
         /// Đọc cả thư mục rồi giải phân quyền một lượt. Dùng chung cho mọi đường CHỈ ĐỌC, để bảng

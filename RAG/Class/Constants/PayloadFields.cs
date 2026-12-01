@@ -46,6 +46,31 @@ namespace RAG.Class.Constants
         /// </summary>
         public const string Stage = "stage";
 
+        /// <summary>
+        /// Mã sự thật của dòng (tiền tố <c>[fact:...]</c>, xem <see cref="LineTags.Fact"/>). Chỉ để truy vết chunk về
+        /// bảng sự thật của kịch bản; không dùng để lọc. Chunk không gắn mã thì không có trường này trong payload.
+        /// </summary>
+        public const string FactId = "factId";
+
+        /// <summary>
+        /// Mã lời đồn hoặc nhận định NPC đang tin (tiền tố <c>[claim:...]</c>, xem <see cref="LineTags.Claim"/>).
+        /// Tách khỏi <see cref="FactId"/> vì đây không phải sự thật. Chunk không gắn mã thì không có trường này.
+        /// </summary>
+        public const string ClaimId = "claimId";
+
+        /// <summary>
+        /// Khóa mở của dòng (tiền tố <c>[mo:...]</c>, xem <see cref="LineTags.Unlock"/>). KHÁC <see cref="FactId"/>:
+        /// trường này DÙNG ĐỂ LỌC — truy hồi chỉ lấy dòng không có trường này hoặc có khóa nằm trong tập khóa đã
+        /// mở. Index keyword, cùng lý do với <see cref="Stage"/>. Chunk không gắn khóa thì không có trường này.
+        /// </summary>
+        public const string UnlockKey = "moKhoa";
+
+        /// <summary>
+        /// Các trường lọc theo kiểu "rỗng HOẶC khớp một trong các giá trị". Cần index KEYWORD — Qdrant từ chối
+        /// lọc theo trường chưa có index — nên đây là danh sách mà đường tạo và đường bổ sung index cùng duyệt.
+        /// </summary>
+        public static readonly IReadOnlyList<string> RevealFilterFields = new[] { Stage, UnlockKey };
+
         public const string Title = "tieu_de";
     }
 }

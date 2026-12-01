@@ -33,6 +33,14 @@
     <Content Include="..\graphrag\*.json" Link="graphrag\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
+  <!-- Output phai phan chieu DUNG corpus/ va graphrag/ o goc repo. CopyToOutputDirectory chi them va ghi de,
+       khong bao gio xoa, nen mot file corpus da doi ten hoac bi bo van nam lai trong output va bi
+       ingest-corpus nap lan voi ban moi (CorpusFiles() doc ca thu muc). Xoa truoc moi lan build de buoc copy
+       o tren dung lai tu dau. -->
+  <Target Name="CleanStaleKnowledgeContent" BeforeTargets="BeforeBuild">
+    <RemoveDir Directories="$(OutDir)corpus;$(OutDir)graphrag" />
+  </Target>
+
   <ItemGroup>
     <PackageReference Include="DotNetEnv" Version="3.2.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />

@@ -10,11 +10,15 @@ namespace RAG.Interface
     /// Giá trị hợp lệ chỉ gồm <c>string</c> và <c>List&lt;string&gt;</c>.
     /// </para>
     /// </summary>
+    /// <param name="UnlockKeys">
+    /// Khóa mở của các dòng nguồn (<c>mo_khoa</c>), chỉ để tra cứu — xem <c>GraphProperties.UnlockKeys</c>.
+    /// </param>
     public sealed record GraphEntityData(string Name,
                                          IReadOnlyList<string> Labels,
                                          IReadOnlyList<string> Aliases,
                                          IReadOnlyList<string> ChunkCodes,
-                                         IReadOnlyDictionary<string, object> Properties);
+                                         IReadOnlyDictionary<string, object> Properties,
+                                         IReadOnlyList<string> UnlockKeys);
 
     /// <summary>
     /// Một quan hệ trong dữ liệu đồ thị viết tay. Loại ĐỐI XỨNG chỉ được khai MỘT chiều ở đây; bộ
@@ -25,13 +29,15 @@ namespace RAG.Interface
     /// prompt chỉ còn một cặp tên trần, và đó là phần lớn giá trị của tầng đồ thị so với RAG thuần.
     /// </para>
     /// </summary>
+    /// <param name="UnlockKeys">Khóa mở của các dòng nguồn (<c>mo_khoa</c>), chỉ để tra cứu.</param>
     public sealed record GraphRelationshipData(string From,
                                                string Type,
                                                string To,
                                                string Status,
                                                bool Negated,
                                                IReadOnlyList<string> ChunkCodes,
-                                               IReadOnlyDictionary<string, object> Properties);
+                                               IReadOnlyDictionary<string, object> Properties,
+                                               IReadOnlyList<string> UnlockKeys);
 
     public sealed record GraphData(IReadOnlyList<GraphEntityData> Entities,
                                    IReadOnlyList<GraphRelationshipData> Relationships);

@@ -28,9 +28,10 @@ namespace RAG.Class.Graph
     /// giới hạn. Chỉ cache danh mục có nội dung thì số khóa bị chặn bởi số NPC thật và bí danh của họ.
     /// </para>
     /// <para>
-    /// 4. KHÓA GỒM CẢ STAGE. Cùng một NPC ở hai stage là hai danh mục khác nhau; khóa chỉ theo tên thì
-    /// danh mục dựng ở stage 3 sẽ được phục vụ cho stage 1. Stage lấy từ bảng cố định của API nên
-    /// số khóa vẫn bị chặn.
+    /// 4. KHÓA GỒM CẢ CỔNG HÉ LỘ (stage + khóa mở đã thỏa). Cùng một NPC ở hai stage, hay trước và sau khi
+    /// người chơi nhắc tới tấm ảnh, là hai danh mục khác nhau; khóa chỉ theo tên thì danh mục dựng ở stage 3
+    /// sẽ được phục vụ cho stage 1. Stage lấy từ bảng cố định của API, khóa mở chỉ gồm khóa có thật trong
+    /// corpus, nên số khóa cache vẫn bị chặn.
     /// </para>
     /// </summary>
     public sealed class CachedGraphEntityCatalog : IGraphEntityCatalog
@@ -61,7 +62,7 @@ namespace RAG.Class.Graph
             // TickCount64 chứ không phải giờ hệ thống: đơn điệu, nên chỉnh đồng hồ máy không làm cả
             // loạt entry hết hạn cùng lúc hay sống mãi.
             var now = Environment.TickCount64;
-            var key = new CacheKey(npcName, scope.Stage);
+            var key = new CacheKey(npcName, scope.Reveal.CacheKey);
 
             if (_entries.TryGetValue(key, out var cached) && cached.ExpiresAt > now)
                 return cached.Catalog;
@@ -91,7 +92,7 @@ namespace RAG.Class.Graph
             return catalog;
         }
 
-        private readonly record struct CacheKey(string NpcName, string? Stage);
+        private readonly record struct CacheKey(string NpcName, string Reveal);
 
         private sealed record CacheEntry(NpcEntityCatalog Catalog, long ExpiresAt);
     }

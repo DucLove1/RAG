@@ -58,11 +58,21 @@ namespace RAG.Extension.DependencyInjection
             // Đường nạp tri thức: bộ đọc theo định dạng + chiến lược cắt đoạn.
             services.AddIngestion(configuration);
 
+            // Khóa mở ("nhắc A thì mới nói B") + bảng hé lộ của corpus. Phải sau AddLLM (bộ chấm cần
+            // ILlmProviderResolver) và trước AddLatencyTracking (bị bọc ở đó). Bảng hé lộ đọc corpus qua
+            // ICorpusIngestionService của AddIngestion, và phạm vi đồ thị đọc bảng này.
+            services.AddUnlocking(configuration);
+
             // Façade pipeline; phụ thuộc vào mọi thứ ở trên.
             services.AddRagPipeline(configuration);
 
             // ProblemDetails + ánh xạ exception nghiệp vụ sang mã HTTP đúng nghĩa.
             services.AddErrorHandling(configuration);
+
+            // Log truy vết từng chặng của một request (câu hỏi → chuẩn hóa → định tuyến → khóa mở → đồ thị → ngữ
+            // cảnh → câu trả lời). Cũng là decorator nên phải sau mọi module ở trên; đứng trước AddLatencyTracking
+            // để tầng đo giờ vẫn là lớp ngoài cùng như comment dưới yêu cầu.
+            services.AddRequestTracing(configuration);
 
             // Đo độ trễ từng chặng. PHẢI ĐỨNG CUỐI CÙNG: khác mọi dòng trên, dòng này không đăng ký
             // service mới mà BỌC những service đã đăng ký ở trên. Đẩy nó lên trên thì nó bọc vào

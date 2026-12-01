@@ -36,6 +36,27 @@ namespace RAG.Class.Constants
 
         /// <summary>Dấu ngăn giữa các tên trong <see cref="Source"/> và khi ghép lại vào payload.</summary>
         public const string SourceSeparator = ", ";
+
+        /// <summary>
+        /// Tiền tố khóa khai MỘT khóa mở: <c>mo_khoa.jack-gio: "Người chơi hỏi về giờ giấc..."</c>. Phần sau dấu
+        /// chấm là tên khóa (đúng tên dùng trong thẻ <c>[mo:jack-gio]</c> ở đầu dòng), giá trị là điều kiện viết
+        /// bằng ngôn ngữ tự nhiên cho bộ chấm.
+        /// <para>
+        /// Một khóa front matter cho mỗi khóa mở, thay vì một khối lồng nhau, vì bộ đọc front matter chỉ nhận
+        /// cặp khóa-giá trị PHẲNG (xem <c>MarkdownFrontMatterExtractor</c>) — giữ định dạng đó còn rẻ hơn kéo
+        /// thêm một thư viện YAML chỉ cho tính năng này.
+        /// </para>
+        /// </summary>
+        public const string UnlockConditionPrefix = "mo_khoa.";
+
+        /// <summary>
+        /// Tiền tố khóa khai các khóa phải mở TRƯỚC: <c>mo_khoa_can.jack-gio: [jack-anh]</c>. Nhiều khóa thì là
+        /// AND. Khóa phụ thuộc phải khai trong cùng tài liệu.
+        /// </summary>
+        public const string UnlockRequiresPrefix = "mo_khoa_can.";
+
+        /// <summary>Dấu ngăn các phần tử của một giá trị danh sách (<c>[a, b]</c>) sau khi bộ đọc đã gỡ ngoặc vuông.</summary>
+        public const char ListItemSeparator = ',';
     }
 
     /// <summary>

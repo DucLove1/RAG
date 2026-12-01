@@ -22,10 +22,10 @@ namespace RAG.Class.Graph
     /// vì làm ở đây nghĩa là kéo về ứng dụng những cạnh mà NPC không được phép nhìn thấy rồi mới bỏ đi.
     /// </para>
     /// <para>
-    /// STAGE: <see cref="GraphScope"/> dựng MỘT lần ở đầu lượt tra rồi đi qua cả ba chỗ lọc — danh
+    /// STAGE VÀ KHÓA MỞ: <see cref="GraphScope"/> dựng MỘT lần ở đầu lượt tra rồi đi qua cả ba chỗ lọc — danh
     /// mục trích thực thể, truy vấn mở rộng, và mã dòng gửi đi tra nguyên văn. Chỗ cuối là việc của
     /// lớp này: dòng liền kề tính bằng số học nên Cypher không bao giờ thấy chúng, và <c>L8</c> liền
-    /// kề một dòng hợp lệ hoàn toàn có thể là dòng của màn sau.
+    /// kề một dòng hợp lệ hoàn toàn có thể là dòng của màn sau, hoặc dòng còn khóa.
     /// </para>
     /// </summary>
     public sealed class EntityGraphSearch : IGraphSearch
@@ -49,10 +49,10 @@ namespace RAG.Class.Graph
         public async Task<GraphContext> SearchAsync(GraphSearchQuery query,
                                                     CancellationToken cancellationToken = default)
         {
-            var scope = await _scopeResolver.ResolveAsync(query.NpcName, query.Stage, cancellationToken);
+            var scope = await _scopeResolver.ResolveAsync(query.NpcName, query.Reveal ?? RevealState.None, cancellationToken);
 
-            // Không biết dòng nào thuộc stage nào thì KHÔNG tra không lọc: suy biến về RAG thuần, và cờ
-            // Degraded chặn câu trả lời lúc này khỏi bị ghi vào cache.
+            // Không biết dòng nào đã hé lộ thì KHÔNG tra không lọc: suy biến về RAG thuần, và cờ Degraded chặn
+            // câu trả lời lúc này khỏi bị ghi vào cache.
             if (scope is null)
                 return GraphContext.DegradedEmpty;
 
@@ -104,7 +104,7 @@ namespace RAG.Class.Graph
 
                 foreach (var code in edge.ChunkCodes)
                 {
-                    // Cypher đã bỏ dòng của stage sau khỏi ma_chunk; lọc lại ở đây vì cùng lý do mà
+                    // Cypher đã bỏ dòng chưa hé lộ khỏi ma_chunk; lọc lại ở đây vì cùng lý do mà
                     // bước tra nguyên văn lọc lại quyền NPC — mã do đồ thị chọn không được tin suông.
                     if (!scope.IsHidden(code) && codes.Add(code))
                         supporting.Add(code);

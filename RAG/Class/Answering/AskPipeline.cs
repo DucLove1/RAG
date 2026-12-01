@@ -133,7 +133,7 @@ namespace RAG.Class.Answering
             var questionEmbedding = await _embeddingProvider.GetEmbeddingsAsync(question, cancellationToken);
 
             var context = await _contextBuilder.BuildAsync(
-                npcName, question, questionEmbedding, topK, stage, cancellationToken);
+                npcName, question, questionEmbedding, topK, stage, history, cancellationToken);
 
             return await _llmProvider.AskAsync(
                 _promptConfig.BuildSystemPrompt(npcName, npcSystem, lengthInstruction),

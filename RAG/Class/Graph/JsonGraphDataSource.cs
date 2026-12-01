@@ -1,6 +1,7 @@
 using Microsoft.Extensions.Options;
 using RAG.Class.Config;
 using RAG.Class.Constants;
+using RAG.Class.Ingestion;
 using RAG.Extension;
 using RAG.Interface;
 using System.Text.Json;
@@ -9,7 +10,7 @@ using System.Text.Json.Serialization;
 namespace RAG.Class.Graph
 {
     /// <summary>
-    /// Đọc <c>entities.json</c> và <c>relationships.json</c> rồi kiểm tám điều trước khi cho phép
+    /// Đọc <c>entities.json</c> và <c>relationships.json</c> rồi kiểm mười điều trước khi cho phép
     /// ghi một dòng nào.
     /// <para>
     /// Phép kiểm mạnh nhất là số 7: MỌI <c>nguon_chunk</c> phải trỏ tới một mã chunk CÓ THẬT, đối
@@ -54,13 +55,19 @@ namespace RAG.Class.Graph
                 .Where(code => code.Length > 0)
                 .ToHashSet(StringComparer.Ordinal);
 
+            var unlockKeyByCode = preview
+                .SelectMany(document => document.Chunks)
+                .Where(chunk => chunk.ChunkCode.Length > 0 && chunk.UnlockKey is not null)
+                .ToDictionary(chunk => chunk.ChunkCode, chunk => chunk.UnlockKey!, StringComparer.Ordinal);
+
             var data = new GraphData(
                 entities.Select(entity => new GraphEntityData(
                     entity.Ten,
                     entity.Nhan ?? new List<string>(),
                     entity.BiDanh ?? new List<string>(),
                     entity.NguonChunk ?? new List<string>(),
-                    ReadProperties(entity.ThuocTinh))).ToList(),
+                    ReadProperties(entity.ThuocTinh),
+                    entity.MoKhoa ?? new List<string>())).ToList(),
                 relationships.Select(relationship => new GraphRelationshipData(
                     relationship.Tu,
                     relationship.Loai,
@@ -68,14 +75,18 @@ namespace RAG.Class.Graph
                     relationship.TrangThai,
                     relationship.PhuDinh ?? false,
                     relationship.NguonChunk ?? new List<string>(),
-                    ReadProperties(relationship.ThuocTinh))).ToList());
+                    ReadProperties(relationship.ThuocTinh),
+                    relationship.MoKhoa ?? new List<string>())).ToList());
 
-            Validate(data, validCodes);
+            Validate(data, validCodes, unlockKeyByCode, preview);
 
             return data;
         }
 
-        private void Validate(GraphData data, IReadOnlySet<string> validCodes)
+        private void Validate(GraphData data,
+                              IReadOnlySet<string> validCodes,
+                              IReadOnlyDictionary<string, string> unlockKeyByCode,
+                              IReadOnlyList<CorpusDocumentPreview> preview)
         {
             var violations = new List<string>();
             var labelsByName = new Dictionary<string, IReadOnlyList<string>>(StringComparer.Ordinal);
@@ -162,8 +173,42 @@ namespace RAG.Class.Graph
                     .Select(pair => $"Ontology: {spec.Name} đối xứng nhưng cap_hop_le thiếu chiều ngược của ({pair.From}, {pair.To})."));
             }
 
+            // 9. mo_khoa khớp với khóa mở THẬT của các dòng nguồn. Đây là siêu dữ liệu chỉ để tra cứu, nhưng một
+            // giá trị tra cứu sai còn tệ hơn không có: người soạn sẽ tin nó khi đi tìm vì sao một cạnh không hiện.
+            violations.AddRange(data.Entities
+                .Select(entity => UnlockMismatch($"Thực thể '{entity.Name}'", entity.UnlockKeys, entity.ChunkCodes, unlockKeyByCode))
+                .OfType<string>());
+
+            violations.AddRange(data.Relationships
+                .Select(relationship => UnlockMismatch($"'{relationship.From}' -{relationship.Type}-> '{relationship.To}'",
+                                                       relationship.UnlockKeys, relationship.ChunkCodes, unlockKeyByCode))
+                .OfType<string>());
+
+            // 10. Luật khóa mở của chính corpus. Kiểm cả ở đây chứ không chỉ ở đường nạp Qdrant: đồ thị giấu cạnh
+            // theo đúng những khóa này, và nạp đồ thị trên một corpus có khóa hỏng là ghi xuống những cạnh không
+            // NPC nào mở được.
+            violations.AddRange(UnlockRuleValidator.Validate(preview));
+
             if (violations.Count > 0)
                 throw new GraphDataInvalidException(InvalidMessage, violations);
+        }
+
+        /// <summary>So <c>mo_khoa</c> đã khai với tập khóa của các dòng nguồn, không phân biệt thứ tự.</summary>
+        private static string? UnlockMismatch(string label,
+                                              IReadOnlyList<string> declared,
+                                              IReadOnlyList<string> chunkCodes,
+                                              IReadOnlyDictionary<string, string> unlockKeyByCode)
+        {
+            var expected = chunkCodes
+                .Select(code => unlockKeyByCode.GetValueOrDefault(code))
+                .OfType<string>()
+                .ToHashSet(StringComparer.Ordinal);
+
+            if (expected.SetEquals(declared))
+                return null;
+
+            return $"{label}: mo_khoa [{string.Join(", ", declared)}] không khớp khóa mở của các dòng nguồn " +
+                   $"[{string.Join(", ", expected.Order(StringComparer.Ordinal))}].";
         }
 
         private static T Read<T>(string path)
@@ -238,7 +283,8 @@ namespace RAG.Class.Graph
             [property: JsonPropertyName("nhan")] List<string>? Nhan,
             [property: JsonPropertyName("bi_danh")] List<string>? BiDanh,
             [property: JsonPropertyName("nguon_chunk")] List<string>? NguonChunk,
-            [property: JsonPropertyName("thuoc_tinh")] Dictionary<string, JsonElement>? ThuocTinh);
+            [property: JsonPropertyName("thuoc_tinh")] Dictionary<string, JsonElement>? ThuocTinh,
+            [property: JsonPropertyName(GraphProperties.UnlockKeys)] List<string>? MoKhoa);
 
         private sealed record RelationshipDocument(
             [property: JsonPropertyName("tu")] string Tu,
@@ -247,6 +293,7 @@ namespace RAG.Class.Graph
             [property: JsonPropertyName("trang_thai")] string TrangThai,
             [property: JsonPropertyName("phu_dinh")] bool? PhuDinh,
             [property: JsonPropertyName("nguon_chunk")] List<string>? NguonChunk,
-            [property: JsonPropertyName("thuoc_tinh")] Dictionary<string, JsonElement>? ThuocTinh);
+            [property: JsonPropertyName("thuoc_tinh")] Dictionary<string, JsonElement>? ThuocTinh,
+            [property: JsonPropertyName(GraphProperties.UnlockKeys)] List<string>? MoKhoa);
     }
 }

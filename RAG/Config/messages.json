@@ -3,6 +3,7 @@
     "RateLimitedTitle": "Hệ thống đang quá tải, vui lòng thử lại sau ít phút.",
     "EmbeddingUnavailableTitle": "Dịch vụ nhúng văn bản tạm thời không dùng được, vui lòng thử lại.",
     "GraphDataInvalidTitle": "Dữ liệu đồ thị tri thức không hợp lệ.",
+    "CorpusDataInvalidTitle": "Corpus tri thức không hợp lệ.",
     "GraphAdminDisabledTitle": "Không tìm thấy.",
     "RouteBenchmarkDisabledTitle": "Không tìm thấy.",
     "GraphUnavailableTitle": "Không kết nối được tới đồ thị tri thức, vui lòng thử lại.",

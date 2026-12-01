@@ -1,4 +1,3 @@
-using System.Text.RegularExpressions;
 using RAG.Class.Constants;
 using RAG.Interface;
 
@@ -32,18 +31,8 @@ namespace RAG.Class.Ingestion
     /// </summary>
     public sealed class LineChunker : IChunkingStrategy
     {
-        /// <summary>
-        /// Tiền tố <c>[stage:ten_stage]</c> ở ĐẦU dòng, tách riêng khỏi nội dung trước khi nhúng.
-        /// <para>
-        /// Đây là cú pháp GIAO THỨC với corpus, cùng loại với công thức sinh mã chunk: lệch cú
-        /// pháp ở đây là một dòng lặng lẽ giữ nguyên tiền tố trong nội dung nhúng, không ném lỗi
-        /// nào cả. <c>ten_stage</c> chỉ nhận chữ, số, gạch dưới — đúng kiểu định danh mà
-        /// <c>RequestDto.Stage</c> mong đợi.
-        /// </para>
-        /// </summary>
-        private static readonly Regex StagePrefix = new(@"^\[stage:([a-zA-Z0-9_]+)\]\s*",
-                                                         RegexOptions.Compiled);
-
+        // Các thẻ tiền tố ở đầu dòng (<c>[stage:..]</c>, <c>[fact:..]</c>, <c>[claim:..]</c>, <c>[mo:..]</c>) do
+        // LineTagParser bóc: đó là cú pháp GIAO THỨC với corpus, tách ra để chunker chỉ còn giữ công thức mã chunk.
         public IEnumerable<TextSegment> Chunk(string text)
         {
             if (string.IsNullOrEmpty(text))
@@ -60,16 +49,9 @@ namespace RAG.Class.Ingestion
                 if (line.Length == 0)
                     continue;
 
-                string? stage = null;
-                var match = StagePrefix.Match(line);
+                var tags = LineTagParser.Parse(line, out var content);
 
-                if (match.Success)
-                {
-                    stage = match.Groups[1].Value;
-                    line = line[match.Length..];
-                }
-
-                yield return new TextSegment(line, ordinal, stage);
+                yield return new TextSegment(content, ordinal, tags.Stage, tags.FactId, tags.ClaimId, tags.UnlockKey);
                 ordinal++;
             }
         }

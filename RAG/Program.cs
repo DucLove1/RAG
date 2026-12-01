@@ -3,11 +3,16 @@ using Microsoft.Extensions.Options;
 using RAG.Class.Config;
 using RAG.Extension.Configuration;
 using RAG.Extension.DependencyInjection;
+using RAG.Extension.Tracing;
 
 // load environment variables from .env file
 Env.Load();
 
 var builder = WebApplication.CreateBuilder(args);
+
+// Bỏ SpanId/TraceId/ParentId khỏi scope của mọi dòng log: mỗi request đã có MỘT mã truy vết (RequestId, gắn
+// bởi RequestTraceMiddleware), và ba mã Activity in kèm từng dòng chỉ làm log dài gấp đôi mà không thêm gì để lọc.
+builder.Logging.Configure(options => options.ActivityTrackingOptions = ActivityTrackingOptions.None);
 // Config/*.json: mỗi file một nhóm section, chèn ngay sau appsettings.json nên env var vẫn đè được.
 builder.Configuration.AddSplitJsonFiles(builder.Environment);
 builder.Configuration.AddEnvironmentVariables();
@@ -34,7 +39,10 @@ builder.Services.AddOpenApi();
 
 var app = builder.Build();
 
-// Phải đặt trước mọi middleware khác để bắt được exception của cả chuỗi phía sau.
+// Ngoài cùng: gắn mã request vào scope log TRƯỚC exception handler, để cả dòng log lỗi 500 cũng mang mã đó.
+app.UseRequestTracing();
+
+// Đặt trước mọi middleware còn lại để bắt được exception của cả chuỗi phía sau.
 app.UseExceptionHandler();
 
 if (app.Environment.IsDevelopment())

@@ -100,6 +100,10 @@ namespace RAG.Extension.DependencyInjection
             services.Decorate<IAskContextBuilder>((inner, sp) => new TimedAskContextBuilder(
                 inner, sp.GetRequiredService<ILatencyTracker>()));
 
+            // Bọc vô điều kiện: khi tính năng tắt, Null Object vẫn được đăng ký nên Decorate luôn có gì để bọc.
+            services.Decorate<IUnlockEvaluator>((inner, sp) => new TimedUnlockEvaluator(
+                inner, sp.GetRequiredService<ILatencyTracker>()));
+
             services.Decorate<IVectorStore>((inner, sp) => new TimedVectorStore(
                 inner, sp.GetRequiredService<ILatencyTracker>()));
 

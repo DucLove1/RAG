@@ -35,6 +35,12 @@ namespace RAG.Class.Retrieval
         /// </summary>
         private volatile bool _ensured;
 
+        /// <summary>
+        /// Đã xác nhận các index lọc hé lộ (<c>stage</c>, <c>moKhoa</c>) tồn tại hay chưa — xem
+        /// <see cref="EnsureRevealIndexesOnceAsync"/>. Chỉ đặt <c>true</c> khi THÀNH CÔNG.
+        /// </summary>
+        private volatile bool _revealIndexesEnsured;
+
         public QdrantVectorStore(QdrantClient client,
                                  IOptions<QDrantConfig> options,
                                  ILogger<QdrantVectorStore> logger)
@@ -63,9 +69,10 @@ namespace RAG.Class.Retrieval
                 if (!collections.Contains(_config.Collection))
                     await CreateCollectionAsync(dimension, cancellationToken);
                 else
-                    await EnsureStageIndexAsync(cancellationToken);
+                    await EnsureRevealIndexesAsync(cancellationToken);
 
                 _ensured = true;
+                _revealIndexesEnsured = true;
             }
             finally
             {
@@ -117,6 +124,9 @@ namespace RAG.Class.Retrieval
                                                                 int topK,
                                                                 CancellationToken cancellationToken = default)
         {
+            if (filter.EmptyOrAnyConditions.Count > 0)
+                await EnsureRevealIndexesOnceAsync(cancellationToken);
+
             var hits = await _client.SearchAsync(
                 collectionName: _config.Collection,
                 vector: queryVector,
@@ -145,31 +155,68 @@ namespace RAG.Class.Retrieval
         }
 
         /// <summary>
-        /// Bổ sung index <c>stage</c> cho collection ĐÃ CÓ.
+        /// Bổ sung index keyword cho các trường lọc hé lộ (<c>stage</c>, <c>moKhoa</c>) của collection ĐÃ CÓ.
         /// <para>
-        /// Index chỉ được tạo cùng lúc tạo collection, nên một collection dựng trước khi có tính năng
-        /// stage không bao giờ có nó — và Qdrant từ chối mọi truy vấn lọc theo trường chưa có index
-        /// (<c>Index required but not found for "stage"</c>), tức là MỌI request có gửi Stage chết bằng
-        /// 500 dù nạp lại corpus bao nhiêu lần. Chỉ kiểm đúng index này: các index cũ đã tồn tại từ
-        /// trước tính năng, và tạo lại một index Text với tham số khác có thể ghi đè cấu hình của nó.
+        /// Index chỉ được tạo cùng lúc tạo collection, nên một collection dựng trước khi có tính năng không bao
+        /// giờ có nó — và Qdrant từ chối mọi truy vấn lọc theo trường chưa có index
+        /// (<c>Index required but not found for "stage"</c>), tức là MỌI request bị lọc chết bằng 500 dù nạp lại
+        /// corpus bao nhiêu lần. Chỉ kiểm đúng các index này: các index cũ đã tồn tại từ trước tính năng, và tạo
+        /// lại một index Text với tham số khác có thể ghi đè cấu hình của nó.
         /// </para>
         /// </summary>
-        private async Task EnsureStageIndexAsync(CancellationToken cancellationToken)
+        private async Task EnsureRevealIndexesAsync(CancellationToken cancellationToken)
         {
             var info = await _client.GetCollectionInfoAsync(_config.Collection, cancellationToken);
 
-            if (info.PayloadSchema.ContainsKey(PayloadFields.Stage))
+            foreach (var field in PayloadFields.RevealFilterFields.Where(field => !info.PayloadSchema.ContainsKey(field)))
+            {
+                _logger.LogInformation("Collection {Collection} chưa có index '{Field}', đang tạo.",
+                    _config.Collection, field);
+
+                await CreateKeywordIndexAsync(field, cancellationToken);
+            }
+        }
+
+        /// <summary>
+        /// Bổ sung index lọc hé lộ còn thiếu, MỘT lần cho mỗi tiến trình, ngay trước truy vấn có lọc đầu tiên.
+        /// <para>
+        /// Ngoại lệ có chủ đích của luật "đường trả lời chỉ ĐỌC": khi corpus có khóa mở, bộ lọc <c>moKhoa</c> áp cho
+        /// MỌI NPC, và Qdrant từ chối lọc theo trường chưa có index. Không có bước này thì deploy code mới trước khi
+        /// nạp lại corpus là MỌI câu hỏi chết bằng 500 — đúng chuyện đã xảy ra khi chạy thử. Tạo index là thao tác
+        /// cộng thêm và idempotent; collection chưa tồn tại thì bỏ qua (đường nạp sẽ tạo kèm index).
+        /// </para>
+        /// </summary>
+        private async Task EnsureRevealIndexesOnceAsync(CancellationToken cancellationToken)
+        {
+            if (_revealIndexesEnsured)
                 return;
 
-            _logger.LogInformation("Collection {Collection} chưa có index '{Field}', đang tạo.",
-                _config.Collection, PayloadFields.Stage);
+            await _ensureLock.WaitAsync(cancellationToken);
+            try
+            {
+                if (_revealIndexesEnsured)
+                    return;
 
-            await _client.CreatePayloadIndexAsync(
+                var collections = await _client.ListCollectionsAsync(cancellationToken);
+
+                if (!collections.Contains(_config.Collection))
+                    return;
+
+                await EnsureRevealIndexesAsync(cancellationToken);
+                _revealIndexesEnsured = true;
+            }
+            finally
+            {
+                _ensureLock.Release();
+            }
+        }
+
+        private Task CreateKeywordIndexAsync(string field, CancellationToken cancellationToken) =>
+            _client.CreatePayloadIndexAsync(
                 collectionName: _config.Collection,
-                fieldName: PayloadFields.Stage,
+                fieldName: field,
                 schemaType: PayloadSchemaType.Keyword,
                 cancellationToken: cancellationToken);
-        }
 
         public async Task CreateCollectionAsync(ulong dimension, CancellationToken cancellationToken = default)
         {
@@ -194,13 +241,10 @@ namespace RAG.Class.Retrieval
                 schemaType: PayloadSchemaType.Keyword,
                 cancellationToken: cancellationToken);
 
-            // Keyword, cùng lý do với ChunkCode/DocId: stage là định danh so khớp nguyên chuỗi,
+            // Keyword, cùng lý do với ChunkCode/DocId: stage và khóa mở là định danh so khớp nguyên chuỗi,
             // không phải văn bản cần tách token.
-            await _client.CreatePayloadIndexAsync(
-                collectionName: _config.Collection,
-                fieldName: PayloadFields.Stage,
-                schemaType: PayloadSchemaType.Keyword,
-                cancellationToken: cancellationToken);
+            foreach (var field in PayloadFields.RevealFilterFields)
+                await CreateKeywordIndexAsync(field, cancellationToken);
 
             await _client.CreatePayloadIndexAsync(
                 collectionName: _config.Collection,
@@ -216,6 +260,8 @@ namespace RAG.Class.Retrieval
                     }
                 },
                 cancellationToken: cancellationToken);
+
+            _revealIndexesEnsured = true;
 
             _logger.LogInformation("Đã tạo collection {Collection} với {Dimension} chiều, độ đo {Distance}.",
                 _config.Collection, dimension, _config.Distance);
@@ -238,7 +284,7 @@ namespace RAG.Class.Retrieval
         public async Task<IReadOnlyDictionary<string, ChunkText>> GetByCodesAsync(
             string npcName,
             IReadOnlyCollection<string> codes,
-            string? stage = null,
+            RevealState? reveal = null,
             CancellationToken cancellationToken = default)
         {
             var found = new Dictionary<string, ChunkText>(StringComparer.Ordinal);
@@ -246,13 +292,18 @@ namespace RAG.Class.Retrieval
             if (codes.Count == 0)
                 return found;
 
+            var revealFilter = VectorSearchFilter.None.WithReveal(reveal);
+
+            if (revealFilter.EmptyOrAnyConditions.Count > 0)
+                await EnsureRevealIndexesOnceAsync(cancellationToken);
+
             var filter = new Filter();
             filter.Must.Add(Conditions.Match(PayloadFields.ChunkCode, codes.ToList()));
             filter.Must.Add(Translate(PayloadFields.NpcNames, npcName));
 
-            // Cùng luật tích lũy với truy hồi KNN: dùng chung AddStage để hai đường không lệch nhau.
-            if (!string.IsNullOrWhiteSpace(stage))
-                AddStage(filter, VectorSearchFilter.None.WithStage(PayloadFields.Stage, StageCatalog.RevealedAt(stage)));
+            // Cùng cổng hé lộ (stage + khóa mở) với truy hồi KNN: dựng qua cùng WithReveal và dịch qua cùng
+            // AddEmptyOrAny, để hai đường không lệch nhau.
+            AddEmptyOrAny(filter, revealFilter);
 
             var points = await _client.ScrollAsync(
                 collectionName: _config.Collection,
@@ -293,7 +344,7 @@ namespace RAG.Class.Retrieval
         /// </summary>
         private Filter? Translate(VectorSearchFilter filter)
         {
-            if (filter.Must.Count == 0 && filter.StageField is null)
+            if (filter.IsEmpty)
                 return null;
 
             var translated = new Filter();
@@ -301,41 +352,43 @@ namespace RAG.Class.Retrieval
             foreach (var condition in filter.Must)
                 translated.Must.Add(Translate(condition.Field, condition.Value));
 
-            AddStage(translated, filter);
+            AddEmptyOrAny(translated, filter);
 
             return translated;
         }
 
         /// <summary>
-        /// Thêm điều kiện stage vào <paramref name="target"/> ở dạng "rỗng HOẶC khớp một trong các
-        /// giá trị".
+        /// Thêm từng điều kiện "rỗng HOẶC khớp một trong các giá trị" vào <paramref name="target"/>.
         /// <para>
-        /// "Should" cạnh "Must" trong Qdrant nghĩa là AND: điểm phải khớp HẾT Must, VÀ khớp ÍT NHẤT
-        /// MỘT điều kiện trong Should. Các điều kiện Should dưới đây — "trường rỗng" và "trường khớp
-        /// một trong các giá trị" — vì vậy diễn đúng thành "rỗng HOẶC khớp" mà
-        /// <see cref="VectorSearchFilter.WithStage"/> mô tả.
+        /// Mỗi điều kiện là MỘT bộ lọc con (<c>Condition.Filter</c>) đặt trong Must, bên trong là hai nhánh
+        /// Should: "trường rỗng" và "trường khớp một trong các giá trị". Không đặt thẳng vào Should của bộ lọc
+        /// ngoài như bản chỉ có stage: Should ở cùng một tầng là MỘT phép OR chung, nên hai cổng (stage và khóa
+        /// mở) sẽ trộn thành "rỗng stage HOẶC rỗng khóa HOẶC ..." — một dòng gắn khóa chưa mở sẽ lọt qua chỉ vì
+        /// nó không gắn stage. Lồng từng cổng vào bộ lọc con của riêng nó thì cổng nào cũng phải qua.
         /// </para>
         /// <para>
-        /// Khớp theo DANH SÁCH (<c>MatchKeywords</c>) chứ không so sánh thứ tự: payload chỉ lưu tên
-        /// stage, không lưu thứ tự, nên "≤ n" phải được trải thành tập tên ở phía gọi. Danh sách rỗng
-        /// thì bỏ điều kiện khớp — một <c>MatchKeywords</c> rỗng không khớp gì cả, còn nhánh "rỗng" vẫn
-        /// giữ các dòng không gắn stage.
+        /// Khớp theo DANH SÁCH (<c>MatchKeywords</c>) chứ không so sánh thứ tự: payload chỉ lưu tên, không lưu
+        /// thứ tự, nên "≤ n" của stage phải được trải thành tập tên ở phía gọi. Danh sách rỗng thì bỏ nhánh khớp —
+        /// một <c>MatchKeywords</c> rỗng không khớp gì cả, còn nhánh "rỗng" vẫn giữ các dòng không gắn thẻ.
         /// </para>
         /// <para>
-        /// Keyword cố định, KHÔNG đi qua <c>_config.FilterMode</c>: giá trị stage là một định danh,
-        /// phải so khớp nguyên chuỗi. FilterMode là núm chỉnh riêng cho cách khớp tên NPC
-        /// (phrase/text/keyword) — dùng chung cho stage là sai chỗ.
+        /// Keyword cố định, KHÔNG đi qua <c>_config.FilterMode</c>: stage và khóa mở là định danh, phải so khớp
+        /// nguyên chuỗi. FilterMode là núm chỉnh riêng cho cách khớp tên NPC (phrase/text/keyword).
         /// </para>
         /// </summary>
-        private static void AddStage(Filter target, VectorSearchFilter filter)
+        private static void AddEmptyOrAny(Filter target, VectorSearchFilter filter)
         {
-            if (filter.StageField is null || filter.StageValues is null)
-                return;
+            foreach (var condition in filter.EmptyOrAnyConditions)
+            {
+                var gate = new Filter();
 
-            target.Should.Add(new Condition { IsEmpty = new IsEmptyCondition { Key = filter.StageField } });
+                gate.Should.Add(new Condition { IsEmpty = new IsEmptyCondition { Key = condition.Field } });
 
-            if (filter.StageValues.Count > 0)
-                target.Should.Add(Conditions.Match(filter.StageField, filter.StageValues.ToList()));
+                if (condition.Values.Count > 0)
+                    gate.Should.Add(Conditions.Match(condition.Field, condition.Values.ToList()));
+
+                target.Must.Add(new Condition { Filter = gate });
+            }
         }
 
         /// <summary>Một điều kiện khớp, theo kiểu khớp đang chọn trong cấu hình.</summary>

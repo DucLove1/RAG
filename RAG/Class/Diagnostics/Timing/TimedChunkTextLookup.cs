@@ -21,9 +21,9 @@ namespace RAG.Class.Diagnostics.Timing
 
         public Task<IReadOnlyDictionary<string, ChunkText>> GetByCodesAsync(string npcName,
                                                                            IReadOnlyCollection<string> codes,
-                                                                           string? stage = null,
+                                                                           RevealState? reveal = null,
                                                                            CancellationToken cancellationToken = default) =>
             _latency.TrackAsync(
-                LatencyStages.ChunkResolve, () => _inner.GetByCodesAsync(npcName, codes, stage, cancellationToken));
+                LatencyStages.ChunkResolve, () => _inner.GetByCodesAsync(npcName, codes, reveal, cancellationToken));
     }
 }

@@ -6,14 +6,27 @@ namespace RAG.Interface
     /// Đây là nguồn mà nhánh đồ thị dùng để biết dòng nào chưa được hé lộ — đồ thị chỉ lưu mã chunk,
     /// không lưu stage.
     /// </param>
-    public sealed record CorpusChunkPreview(string ChunkCode, string Text, string? Stage = null);
+    /// <param name="FactId">Mã sự thật lấy từ tiền tố <c>[fact:...]</c> của dòng gốc; <c>null</c> khi không gắn.</param>
+    /// <param name="ClaimId">Mã lời đồn hoặc nhận định lấy từ tiền tố <c>[claim:...]</c> của dòng gốc; <c>null</c> khi không gắn.</param>
+    /// <param name="UnlockKey">
+    /// Khóa mở lấy từ tiền tố <c>[mo:...]</c> của dòng gốc; <c>null</c> khi không gắn. Cùng vai trò với
+    /// <paramref name="Stage"/>: đồ thị chỉ lưu mã chunk, nên đây là nguồn để biết dòng nào còn bị khóa.
+    /// </param>
+    public sealed record CorpusChunkPreview(string ChunkCode,
+                                            string Text,
+                                            string? Stage = null,
+                                            string? FactId = null,
+                                            string? ClaimId = null,
+                                            string? UnlockKey = null);
 
     /// <summary>Toàn bộ đoạn cắt ra từ một tài liệu, chưa nhúng và chưa ghi.</summary>
+    /// <param name="UnlockRules">Các khóa mở khai trong front matter của tài liệu này, sắp theo tên khóa.</param>
     public sealed record CorpusDocumentPreview(string DocId,
                                                string FileName,
                                                IReadOnlyList<string> NpcNames,
                                                IReadOnlyDictionary<string, string> Metadata,
-                                               IReadOnlyList<CorpusChunkPreview> Chunks);
+                                               IReadOnlyList<CorpusChunkPreview> Chunks,
+                                               IReadOnlyList<UnlockRule> UnlockRules);
 
     /// <summary>Một tài liệu của corpus và danh sách NPC được biết nó.</summary>
     public sealed record CorpusDocumentReport(string DocId, string FileName, IReadOnlyList<string> NpcNames);

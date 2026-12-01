@@ -16,35 +16,46 @@ namespace RAG.Interface
     public sealed record PayloadMatchCondition(string Field, string Value);
 
     /// <summary>
-    /// Bộ lọc payload đi kèm truy vấn. Mọi điều kiện trong <see cref="Must"/> phải cùng đúng
-    /// (AND); <see cref="StageField"/>/<see cref="StageValues"/> thêm đúng MỘT điều kiện kiểu khác:
-    /// trường đó phải RỖNG (không gắn) HOẶC khớp MỘT TRONG các giá trị — xem <see cref="WithStage"/>.
+    /// Một điều kiện "trường <paramref name="Field"/> RỖNG (payload không có khóa đó) HOẶC khớp MỘT TRONG
+    /// <paramref name="Values"/>".
+    /// <para>
+    /// Đây là hình dạng chung của mọi cổng hé lộ theo dòng: dòng không gắn thẻ thì luôn qua (nhánh "rỗng"),
+    /// dòng có gắn thì phải nằm trong tập được phép. Stage truyền tập tích lũy (<c>["1","2","3"]</c> ở stage 3),
+    /// khóa mở truyền tập khóa đã thỏa. Danh sách rỗng là hợp lệ và nghĩa là chỉ còn các dòng không gắn thẻ.
+    /// </para>
+    /// </summary>
+    public sealed record PayloadEmptyOrAnyCondition(string Field, IReadOnlyList<string> Values);
+
+    /// <summary>
+    /// Bộ lọc payload đi kèm truy vấn. Mọi điều kiện trong <see cref="Must"/> phải cùng đúng (AND), và
+    /// MỌI điều kiện trong <see cref="EmptyOrAny"/> cũng phải cùng đúng — mỗi cái tự là một phép OR
+    /// "rỗng hoặc khớp" của riêng nó.
     /// </summary>
     public sealed record VectorSearchFilter(IReadOnlyList<PayloadMatchCondition> Must,
-                                            string? StageField = null,
-                                            IReadOnlyList<string>? StageValues = null)
+                                            IReadOnlyList<PayloadEmptyOrAnyCondition>? EmptyOrAny = null)
     {
         public static VectorSearchFilter None { get; } = new(Array.Empty<PayloadMatchCondition>());
 
         public static VectorSearchFilter Match(string field, string value) =>
             new(new[] { new PayloadMatchCondition(field, value) });
 
+        /// <summary>Điều kiện "rỗng hoặc khớp" đã thêm; không bao giờ null.</summary>
+        public IReadOnlyList<PayloadEmptyOrAnyCondition> EmptyOrAnyConditions =>
+            EmptyOrAny ?? Array.Empty<PayloadEmptyOrAnyCondition>();
+
+        public bool IsEmpty => Must.Count == 0 && EmptyOrAnyConditions.Count == 0;
+
         /// <summary>
         /// Thêm điều kiện "trường <paramref name="field"/> rỗng HOẶC khớp một trong
-        /// <paramref name="values"/>", giữ nguyên mọi điều kiện <see cref="Must"/> đã có.
+        /// <paramref name="values"/>", giữ nguyên mọi điều kiện đã có.
         /// <para>
-        /// "Rỗng" ở đây nghĩa là payload không có khóa đó — đúng hệt những chunk không bao giờ
-        /// gắn tiền tố <c>[stage:...]</c>. Nhờ vậy một NPC không dùng tính năng stage không bị
-        /// ảnh hưởng gì khi filter này được áp lên: toàn bộ chunk của NPC đó rỗng trường stage,
-        /// nên nhánh "rỗng" của OR luôn đúng.
-        /// </para>
-        /// <para>
-        /// Nhận DANH SÁCH giá trị để diễn đạt luật tích lũy: ở stage 3 truyền <c>["1","2","3"]</c>.
-        /// Danh sách rỗng là hợp lệ và nghĩa là chỉ còn các dòng không gắn stage.
+        /// "Rỗng" nghĩa là payload không có khóa đó — đúng hệt những chunk không bao giờ gắn thẻ tương ứng.
+        /// Nhờ vậy một NPC không dùng tính năng không bị ảnh hưởng gì khi filter này được áp lên: toàn bộ
+        /// chunk của NPC đó rỗng trường ấy, nên nhánh "rỗng" của OR luôn đúng.
         /// </para>
         /// </summary>
-        public VectorSearchFilter WithStage(string field, IReadOnlyList<string> values) =>
-            this with { StageField = field, StageValues = values };
+        public VectorSearchFilter WithEmptyOrAny(string field, IReadOnlyList<string> values) =>
+            this with { EmptyOrAny = EmptyOrAnyConditions.Append(new PayloadEmptyOrAnyCondition(field, values)).ToList() };
     }
 
     /// <summary>

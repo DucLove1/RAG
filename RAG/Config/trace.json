@@ -1,0 +1,19 @@
+{
+  "RequestTrace": {
+    "Enabled": true,
+    "RequestIdHeader": "X-Request-Id",
+    "MaxRequestIdLength": 64,
+    "ExcludedPaths": [
+      "/api/query/check-health"
+    ],
+    "LogContent": true,
+    "MaxTextLength": 400,
+    "LogPrompts": false,
+    "MaxPromptLength": 12000,
+    "TruncationSuffix": "…",
+    "HiddenContentFormat": "<{0} ký tự>",
+    "NoneText": "-",
+    "ListSeparator": ", ",
+    "ScoreFormat": "F3"
+  }
+}

@@ -1,11 +1,42 @@
 [
   {
+    "tu": "Vụ án mạng đêm qua",
+    "loai": "XAY_RA_VAO",
+    "den": "Đêm xảy ra án mạng",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "00_boi-canh-chung#L1"
+    ]
+  },
+  {
+    "tu": "Vụ án mạng đêm qua",
+    "loai": "XAY_RA_TAI",
+    "den": "Ngôi nhà nạn nhân",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "00_boi-canh-chung#L1"
+    ]
+  },
+  {
+    "tu": "Ngôi nhà nạn nhân",
+    "loai": "NAM_TRONG",
+    "den": "Khu phố",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "00_boi-canh-chung#L1"
+    ]
+  },
+  {
     "tu": "Chris",
     "loai": "CO_QUAN_HE_TINH_CAM",
     "den": "Danie",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "00_boi-canh-chung#L1"
+      "10_james#L1",
+      "11_michael#L1",
+      "20_wills#L1",
+      "21_brad#L1",
+      "30_tin-don-khu-pho#L1"
     ]
   },
   {
@@ -14,7 +45,11 @@
     "den": "Cặp đôi Chris–Danie",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "00_boi-canh-chung#L1"
+      "10_james#L1",
+      "11_michael#L1",
+      "20_wills#L1",
+      "21_brad#L1",
+      "30_tin-don-khu-pho#L1"
     ]
   },
   {
@@ -23,381 +58,31 @@
     "den": "Cặp đôi Chris–Danie",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "00_boi-canh-chung#L1"
+      "10_james#L1",
+      "11_michael#L1",
+      "20_wills#L1",
+      "21_brad#L1",
+      "30_tin-don-khu-pho#L1"
     ]
   },
   {
     "tu": "Chris",
     "loai": "LA_NAN_NHAN_TRONG",
-    "den": "Vụ án Chris–Danie",
+    "den": "Vụ án mạng đêm qua",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "00_boi-canh-chung#L1"
+      "10_james#L1",
+      "11_michael#L1"
     ]
   },
   {
     "tu": "Danie",
     "loai": "LA_NAN_NHAN_TRONG",
-    "den": "Vụ án Chris–Danie",
+    "den": "Vụ án mạng đêm qua",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "00_boi-canh-chung#L1"
-    ]
-  },
-  {
-    "tu": "Cặp đôi Chris–Danie",
-    "loai": "LA_NAN_NHAN_TRONG",
-    "den": "Vụ án Chris–Danie",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L1"
-    ]
-  },
-  {
-    "tu": "Cặp đôi Chris–Danie",
-    "loai": "SONG_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L2"
-    ]
-  },
-  {
-    "tu": "Thi thể Chris",
-    "loai": "DUOC_TIM_THAY_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L2"
-    ]
-  },
-  {
-    "tu": "Thi thể Danie",
-    "loai": "DUOC_TIM_THAY_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L2"
-    ]
-  },
-  {
-    "tu": "Vũng máu tại hiện trường",
-    "loai": "DUOC_TIM_THAY_TAI",
-    "den": "Phòng ăn",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L2"
-    ]
-  },
-  {
-    "tu": "Vũng máu tại hiện trường",
-    "loai": "DUOC_TIM_THAY_TAI",
-    "den": "Phòng khách",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L2"
-    ]
-  },
-  {
-    "tu": "Phòng ăn",
-    "loai": "NAM_TRONG",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L2"
-    ]
-  },
-  {
-    "tu": "Phòng khách",
-    "loai": "NAM_TRONG",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L2"
-    ]
-  },
-  {
-    "tu": "Nhà bếp",
-    "loai": "NAM_TRONG",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L2"
-    ]
-  },
-  {
-    "tu": "Vụ án Chris–Danie",
-    "loai": "XAY_RA_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L2"
-    ]
-  },
-  {
-    "tu": "Vụ án Chris–Danie",
-    "loai": "XAY_RA_VAO",
-    "den": "Đêm xảy ra án mạng",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L3"
-    ]
-  },
-  {
-    "tu": "Thời điểm xảy ra vụ án",
-    "loai": "DANH_DAU",
-    "den": "Vụ án Chris–Danie",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L3"
-    ]
-  },
-  {
-    "tu": "Ngôi nhà nạn nhân",
-    "loai": "CO_DAU_HIEU",
-    "den": "Giả thuyết giết người rồi tự sát",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L4"
-    ],
-    "thuoc_tinh": {
-      "mo_ta": "Hiện trường mang dấu hiệu của một vụ giết người rồi tự sát."
-    }
-  },
-  {
-    "tu": "Giả thuyết giết người rồi tự sát",
-    "loai": "GAY_RA_BOI",
-    "den": "Cặp đôi Chris–Danie",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "00_boi-canh-chung#L4"
-    ]
-  },
-  {
-    "tu": "Wills",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Người dân khu phố",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L1"
-    ]
-  },
-  {
-    "tu": "Daniel",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Người dân khu phố",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L1"
-    ]
-  },
-  {
-    "tu": "Thomas",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Người dân khu phố",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L1"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "CHUNG_KIEN",
-    "den": "Tiếng la hét",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L1"
-    ],
-    "thuoc_tinh": {
-      "giac_quan": "thính giác"
-    }
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "CHUNG_KIEN",
-    "den": "Tiếng đập phá",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L1"
-    ],
-    "thuoc_tinh": {
-      "giac_quan": "thính giác"
-    }
-  },
-  {
-    "tu": "Tiếng la hét",
-    "loai": "XAY_RA_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L1"
-    ]
-  },
-  {
-    "tu": "Tiếng đập phá",
-    "loai": "XAY_RA_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L1"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "KHAI_RANG",
-    "den": "Thường xuyên có tiếng la hét và đập phá từ ngôi nhà nạn nhân",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L2"
-    ],
-    "thuoc_tinh": {
-      "tan_suat": "thường xuyên, không chỉ riêng đêm án mạng"
-    }
-  },
-  {
-    "tu": "Thường xuyên có tiếng la hét và đập phá từ ngôi nhà nạn nhân",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L2"
-    ]
-  },
-  {
-    "tu": "Arthur",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Người dân khu phố",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "12_chung_tin-don-khoa-minh-trong-nha#L1"
-    ]
-  },
-  {
-    "tu": "Clara",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Người dân khu phố",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "12_chung_tin-don-khoa-minh-trong-nha#L1"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "KHAI_RANG",
-    "den": "Chris và Danie là những người kỳ dị hay khóa mình trong nhà",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "12_chung_tin-don-khoa-minh-trong-nha#L1"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "CO_DAC_DIEM",
-    "den": "Kỳ dị",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L3",
-      "12_chung_tin-don-khoa-minh-trong-nha#L1"
-    ]
-  },
-  {
-    "tu": "Danie",
-    "loai": "CO_DAC_DIEM",
-    "den": "Kỳ dị",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L3",
-      "12_chung_tin-don-khoa-minh-trong-nha#L1"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "CO_THAI_DO_VOI",
-    "den": "Cặp đôi Chris–Danie",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L3",
-      "12_chung_tin-don-khoa-minh-trong-nha#L1"
-    ],
-    "thuoc_tinh": {
-      "thai_do": "chủ động tránh xa"
-    }
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "KHAI_RANG",
-    "den": "Chris và Danie khóa mình trong nhà vì cãi nhau",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "12_chung_tin-don-khoa-minh-trong-nha#L2"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "KHAI_RANG",
-    "den": "Chris từng đánh Danie",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "12_chung_tin-don-khoa-minh-trong-nha#L2"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "GAY_RA",
-    "den": "Cãi nhau giữa Chris và Danie",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L4",
-      "12_chung_tin-don-khoa-minh-trong-nha#L2"
-    ]
-  },
-  {
-    "tu": "Danie",
-    "loai": "GAY_RA",
-    "den": "Cãi nhau giữa Chris và Danie",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L4",
-      "12_chung_tin-don-khoa-minh-trong-nha#L2"
-    ]
-  },
-  {
-    "tu": "Cãi nhau giữa Chris và Danie",
-    "loai": "XAY_RA_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L4",
-      "12_chung_tin-don-khoa-minh-trong-nha#L2",
-      "20_wills#L3"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "BAO_LUC_VOI",
-    "den": "Danie",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L4",
-      "12_chung_tin-don-khoa-minh-trong-nha#L2"
-    ]
-  },
-  {
-    "tu": "Chris và Danie khóa mình trong nhà vì cãi nhau",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "12_chung_tin-don-khoa-minh-trong-nha#L2"
-    ]
-  },
-  {
-    "tu": "Chris từng đánh Danie",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết Chris mất kiểm soát",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "12_chung_tin-don-khoa-minh-trong-nha#L2"
+      "10_james#L1",
+      "11_michael#L1"
     ]
   },
   {
@@ -406,11 +91,10 @@
     "den": "Tiếng súng thứ nhất",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "20_wills#L1"
-    ],
-    "thuoc_tinh": {
-      "giac_quan": "thính giác"
-    }
+      "10_james#L2",
+      "11_michael#L2",
+      "20_wills#L4"
+    ]
   },
   {
     "tu": "Wills",
@@ -418,569 +102,306 @@
     "den": "Tiếng súng thứ hai",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "20_wills#L1"
-    ],
-    "thuoc_tinh": {
-      "giac_quan": "thính giác"
-    }
+      "10_james#L2",
+      "11_michael#L2",
+      "20_wills#L4"
+    ]
   },
   {
     "tu": "Tiếng súng thứ nhất",
     "loai": "XAY_RA_VAO",
-    "den": "Đêm xảy ra án mạng",
+    "den": "Lúc 21:00",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "10_chung_canh-sat#L2",
-      "20_wills#L1"
+      "10_james#L2",
+      "11_michael#L2",
+      "20_wills#L4"
     ]
   },
   {
     "tu": "Tiếng súng thứ hai",
     "loai": "XAY_RA_VAO",
-    "den": "Đêm xảy ra án mạng",
+    "den": "Lúc 21:15",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "10_chung_canh-sat#L2",
-      "20_wills#L1"
+      "10_james#L2",
+      "11_michael#L2",
+      "20_wills#L4"
     ]
   },
   {
-    "tu": "Mốc 15 phút sau tiếng súng thứ nhất",
-    "loai": "DANH_DAU",
-    "den": "Tiếng súng thứ hai",
+    "tu": "Danie bị bắn",
+    "loai": "XAY_RA_VAO",
+    "den": "Lúc 21:00",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "10_chung_canh-sat#L2",
-      "20_wills#L1"
+      "10_james#L3",
+      "11_michael#L3"
     ]
   },
   {
-    "tu": "Mốc 15 phút sau tiếng súng thứ nhất",
+    "tu": "Chris bị bắn vào đầu",
+    "loai": "XAY_RA_VAO",
+    "den": "Lúc 21:15",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "10_james#L3",
+      "11_michael#L3"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "SO_HUU",
+    "den": "Khẩu súng",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "10_james#L4",
+      "11_michael#L4"
+    ]
+  },
+  {
+    "tu": "Khẩu súng",
+    "loai": "CO_MAT_TAI",
+    "den": "Ngăn kéo tủ đầu giường",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "10_james#L4",
+      "11_michael#L4"
+    ]
+  },
+  {
+    "tu": "Ngăn kéo tủ đầu giường",
     "loai": "NAM_TRONG",
-    "den": "Đêm xảy ra án mạng",
-    "trang_thai": "loi_khai",
+    "den": "Ngôi nhà nạn nhân",
+    "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "10_chung_canh-sat#L2",
-      "20_wills#L1"
+      "10_james#L4",
+      "11_michael#L4"
     ]
   },
   {
-    "tu": "Wills",
+    "tu": "James",
     "loai": "KHAI_RANG",
-    "den": "Có hai tiếng súng cách nhau 15 phút trong đêm án mạng",
-    "trang_thai": "loi_khai",
+    "den": "Nghe hàng xóm kể rằng Chris là một người chồng tồi tệ",
+    "trang_thai": "tin_don",
     "nguon_chunk": [
-      "20_wills#L1"
+      "10_james#L5"
     ]
   },
   {
-    "tu": "Có hai tiếng súng cách nhau 15 phút trong đêm án mạng",
-    "loai": "MAU_THUAN",
+    "tu": "James",
+    "loai": "KHAI_RANG",
+    "den": "Chris giết Danie rồi sau đó Chris tự sát",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "10_james#L6"
+    ]
+  },
+  {
+    "tu": "Chris giết Danie rồi sau đó Chris tự sát",
+    "loai": "UNG_HO",
     "den": "Giả thuyết giết người rồi tự sát",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "20_wills#L1"
-    ],
-    "thuoc_tinh": {
-      "mo_ta": "Một người tự sát sau khi bắn người kia thì khó có khoảng cách 15 phút giữa hai phát."
-    }
+      "10_james#L6"
+    ]
   },
   {
-    "tu": "Wills",
+    "tu": "James",
     "loai": "KHAI_RANG",
-    "den": "Chris là một gã bạn trai tồi tệ và bạo lực",
+    "den": "Dựa vào khẩu súng của Chris, dấu vân tay của Chris trên súng và lời hàng xóm về những lần cãi nhau để kết luận tự sát",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "20_wills#L2"
+      "10_james#L7"
     ]
   },
   {
-    "tu": "Chris",
-    "loai": "CO_DAC_DIEM",
-    "den": "Bạn trai tồi tệ",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "20_wills#L2"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "CO_DAC_DIEM",
-    "den": "Bạo lực",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "20_wills#L2",
-      "23_johny#L2",
-      "23_johny#L11"
-    ]
-  },
-  {
-    "tu": "Chris là một gã bạn trai tồi tệ và bạo lực",
+    "tu": "Dựa vào khẩu súng của Chris, dấu vân tay của Chris trên súng và lời hàng xóm về những lần cãi nhau để kết luận tự sát",
     "loai": "UNG_HO",
-    "den": "Giả thuyết Chris mất kiểm soát",
+    "den": "Giả thuyết giết người rồi tự sát",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "20_wills#L2"
+      "10_james#L7"
     ]
   },
   {
-    "tu": "Brad",
-    "loai": "QUEN_BIET",
-    "den": "Chris",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "21_brad#L1"
-    ],
-    "thuoc_tinh": {
-      "muc_do": "bạn từ năm cấp 3"
-    }
-  },
-  {
-    "tu": "Brad",
-    "loai": "CO_MAT_TAI",
-    "den": "Trường cấp 3",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "21_brad#L1"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "CO_MAT_TAI",
-    "den": "Trường cấp 3",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "21_brad#L1"
-    ]
-  },
-  {
-    "tu": "Brad",
-    "loai": "CO_MAT_TAI",
-    "den": "Trường đại học",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "21_brad#L1"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "CO_MAT_TAI",
-    "den": "Trường đại học",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "21_brad#L1"
-    ]
-  },
-  {
-    "tu": "Brad",
-    "loai": "QUEN_BIET",
-    "den": "Danie",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "21_brad#L2"
-    ],
-    "thuoc_tinh": {
-      "muc_do": "gián tiếp, chỉ qua Chris và lời kể của Chris"
-    }
-  },
-  {
-    "tu": "Brad",
+    "tu": "James",
     "loai": "KHAI_RANG",
-    "den": "Chris là người có tham vọng và lạc quan",
+    "den": "Cửa sổ là do nạn nhân mở ra rồi quên khóa lại",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "21_brad#L3"
+      "10_james#L8"
     ]
   },
   {
-    "tu": "Brad",
+    "tu": "Cửa sổ là do nạn nhân mở ra rồi quên khóa lại",
+    "loai": "UNG_HO",
+    "den": "Giả thuyết nạn nhân tự mở cửa sổ",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "10_james#L8"
+    ]
+  },
+  {
+    "tu": "James",
     "loai": "KHAI_RANG",
-    "den": "Chris không dễ bị mất kiểm soát",
+    "den": "15 phút giữa hai tiếng súng là do Chris say rượu nên do dự rồi mới tự sát",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "21_brad#L3"
+      "10_james#L9"
     ]
   },
   {
-    "tu": "Chris",
-    "loai": "CO_DAC_DIEM",
-    "den": "Tham vọng",
+    "tu": "15 phút giữa hai tiếng súng là do Chris say rượu nên do dự rồi mới tự sát",
+    "loai": "UNG_HO",
+    "den": "Giả thuyết giết người rồi tự sát",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "21_brad#L3"
+      "10_james#L9"
     ]
   },
   {
-    "tu": "Chris",
-    "loai": "CO_DAC_DIEM",
-    "den": "Lạc quan",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "21_brad#L3"
-    ]
-  },
-  {
-    "tu": "Chris không dễ bị mất kiểm soát",
-    "loai": "MAU_THUAN",
-    "den": "Giả thuyết Chris mất kiểm soát",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "21_brad#L3"
-    ]
-  },
-  {
-    "tu": "Brad",
+    "tu": "James",
     "loai": "KHAI_RANG",
-    "den": "Chris và Danie đang yêu nhau sâu đậm",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "21_brad#L4"
-    ]
-  },
-  {
-    "tu": "Chris và Danie đang yêu nhau sâu đậm",
-    "loai": "MAU_THUAN",
-    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "21_brad#L4"
-    ]
-  },
-  {
-    "tu": "Bread",
-    "loai": "SONG_TAI",
-    "den": "Nhà của Bread",
+    "den": "Không để ý vết cạy trên chốt cửa sổ; Michael mới là người thấy vết đó",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L1"
-    ],
-    "thuoc_tinh": {
-      "thoi_diem": "qua nhiều thế hệ"
-    }
+      "10_james#L10"
+    ]
   },
   {
-    "tu": "Nhà của Bread",
+    "tu": "James",
+    "loai": "KHAI_RANG",
+    "den": "Chỉ biết dấu vân tay của Chris có trên khẩu súng và bảo người chơi hỏi Edward về các chi tiết pháp y",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "10_james#L11"
+    ]
+  },
+  {
+    "tu": "Chốt cửa sổ",
     "loai": "NAM_TRONG",
-    "den": "Khu phố",
-    "trang_thai": "loi_khai",
+    "den": "Cửa sổ",
+    "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L1"
+      "11_michael#L5"
     ]
   },
   {
-    "tu": "Bread",
-    "loai": "CO_CHUNG_CU_NGOAI_PHAM",
-    "den": "Đêm xảy ra án mạng",
-    "trang_thai": "loi_khai",
-    "phu_dinh": true,
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L2"
-    ],
-    "thuoc_tinh": {
-      "mo_ta": "Vào thời gian xảy ra án mạng thì Bread đã đi ngủ, không ai xác nhận được."
-    }
-  },
-  {
-    "tu": "Bread",
-    "loai": "LAM_CHU",
-    "den": "Tiệm bánh mì của Bread",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L3"
-    ]
-  },
-  {
-    "tu": "Tiệm bánh mì của Bread",
-    "loai": "NAM_TRONG",
-    "den": "Khu phố",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L3"
-    ]
-  },
-  {
-    "tu": "Ngôi nhà nạn nhân",
-    "loai": "NAM_TRONG",
-    "den": "Khu phố",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L3"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "SONG_TAI",
-    "den": "Khu phố",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L3"
-    ]
-  },
-  {
-    "tu": "Chris chuyển tới khu phố",
-    "loai": "XAY_RA_TAI",
-    "den": "Khu phố",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L3"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "LA_KHACH_CUA",
-    "den": "Tiệm bánh mì của Bread",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L3"
-    ],
-    "thuoc_tinh": {
-      "tan_suat": "mỗi ngày"
-    }
-  },
-  {
-    "tu": "Chris ngừng đến tiệm bánh mì",
-    "loai": "XAY_RA_TAI",
-    "den": "Tiệm bánh mì của Bread",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L3"
-    ]
-  },
-  {
-    "tu": "Chris ngừng đến tiệm bánh mì",
-    "loai": "XAY_RA_VAO",
-    "den": "Dạo gần đây",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L3"
-    ]
-  },
-  {
-    "tu": "Chris ngừng đến tiệm bánh mì",
+    "tu": "Chốt cửa sổ",
     "loai": "CO_DAU_HIEU",
-    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
+    "den": "Vết như bị cạy từ bên ngoài",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "11_michael#L5"
+    ]
+  },
+  {
+    "tu": "Chốt cửa sổ",
+    "loai": "MANH_MOI_CHO",
+    "den": "Giả thuyết có người thứ ba tại hiện trường",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L3"
+      "11_michael#L5"
     ]
   },
   {
-    "tu": "Bread",
+    "tu": "Michael",
     "loai": "KHAI_RANG",
-    "den": "Chris có điều bất thường trong những lần cuối đến tiệm bánh mì",
+    "den": "Không tìm được dấu vết nào thêm vì mưa lớn đã xóa hết dấu chân dưới bệ cửa sổ",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L4"
+      "11_michael#L6"
     ]
   },
   {
-    "tu": "Bread",
+    "tu": "Michael",
     "loai": "KHAI_RANG",
-    "den": "Có thể Chris đang có vấn đề với Danie",
+    "den": "Đêm qua trời mưa rất lớn",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "11_michael#L7"
+    ]
+  },
+  {
+    "tu": "Michael",
+    "loai": "KHAI_RANG",
+    "den": "Nghe hàng xóm kể rằng Chris là một người chồng tồi tệ",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "11_michael#L8"
+    ]
+  },
+  {
+    "tu": "Michael",
+    "loai": "KHAI_RANG",
+    "den": "Nghi ngờ nhưng không khẳng định Chris giết Danie rồi tự sát",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L4"
+      "11_michael#L9"
     ]
   },
   {
-    "tu": "Chris",
-    "loai": "CO_DAC_DIEM",
-    "den": "Có biểu hiện bất thường",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L4"
-    ]
-  },
-  {
-    "tu": "Có thể Chris đang có vấn đề với Danie",
+    "tu": "Nghi ngờ nhưng không khẳng định Chris giết Danie rồi tự sát",
     "loai": "UNG_HO",
-    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
+    "den": "Giả thuyết giết người rồi tự sát",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L4"
+      "11_michael#L9"
     ]
   },
   {
-    "tu": "Bread",
+    "tu": "Michael",
     "loai": "KHAI_RANG",
-    "den": "4–5 tháng trước Chris khá bình tĩnh còn Danie đầy năng lượng và tích cực",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L5"
-    ]
-  },
-  {
-    "tu": "Mốc 4–5 tháng trước",
-    "loai": "DANH_DAU",
-    "den": "4–5 tháng trước Chris khá bình tĩnh còn Danie đầy năng lượng và tích cực",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L5"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "CO_DAC_DIEM",
-    "den": "Bình tĩnh",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L5"
-    ]
-  },
-  {
-    "tu": "Danie",
-    "loai": "CO_DAC_DIEM",
-    "den": "Đầy năng lượng",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L5"
-    ]
-  },
-  {
-    "tu": "Danie",
-    "loai": "CO_DAC_DIEM",
-    "den": "Tích cực",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L5"
-    ]
-  },
-  {
-    "tu": "4–5 tháng trước Chris khá bình tĩnh còn Danie đầy năng lượng và tích cực",
-    "loai": "MAU_THUAN",
-    "den": "Giả thuyết Chris mất kiểm soát",
+    "den": "Cửa sổ có thể do kẻ đột nhập nhưng cũng có thể nạn nhân mở cho mát",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "22_ong-lao-tiem-banh-mi#L5"
+      "11_michael#L10"
     ]
   },
   {
-    "tu": "Margaret",
-    "loai": "LA_ONG_BA_CUA",
-    "den": "Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L1"
-    ]
-  },
-  {
-    "tu": "Margaret",
-    "loai": "SONG_TAI",
-    "den": "Nhà Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L1"
-    ]
-  },
-  {
-    "tu": "Johny",
-    "loai": "SONG_TAI",
-    "den": "Nhà Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L1"
-    ]
-  },
-  {
-    "tu": "Margaret",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Gia đình Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L1"
-    ]
-  },
-  {
-    "tu": "Johny",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Gia đình Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L1"
-    ]
-  },
-  {
-    "tu": "Ba mẹ Johny",
-    "loai": "LA_CHA_ME_CUA",
-    "den": "Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L2"
-    ]
-  },
-  {
-    "tu": "Ba mẹ Johny",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Gia đình Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L2"
-    ]
-  },
-  {
-    "tu": "Ba mẹ Johny",
-    "loai": "GAY_RA",
-    "den": "Xung đột bạo lực của ba mẹ Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L2"
-    ]
-  },
-  {
-    "tu": "Xung đột bạo lực của ba mẹ Johny",
-    "loai": "XAY_RA_VAO",
-    "den": "Thời thơ ấu của Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L2"
-    ]
-  },
-  {
-    "tu": "Margaret",
-    "loai": "KHAI_RANG",
-    "den": "Ba mẹ Johny thường xuyên cãi nhau và bạo lực khi Johny còn bé",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L2"
-    ]
-  },
-  {
-    "tu": "Ba mẹ Johny",
-    "loai": "GAY_RA",
-    "den": "Vụ tự sát của ba mẹ Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L3"
-    ]
-  },
-  {
-    "tu": "Vụ tự sát của ba mẹ Johny",
-    "loai": "GIONG_VOI",
-    "den": "Vụ án Chris–Danie",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L3"
-    ],
-    "thuoc_tinh": {
-      "mo_ta": "Hiện trường vụ tự sát của ba mẹ Johny tương tự hiện trường vụ án Chris–Danie."
-    }
-  },
-  {
-    "tu": "Margaret",
-    "loai": "KHAI_RANG",
-    "den": "Vụ tự sát của ba mẹ Johny tương tự hiện trường vụ án Chris–Danie",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "24_ba-johny#L3"
-    ]
-  },
-  {
-    "tu": "Vụ tự sát của ba mẹ Johny tương tự hiện trường vụ án Chris–Danie",
+    "tu": "Cửa sổ có thể do kẻ đột nhập nhưng cũng có thể nạn nhân mở cho mát",
     "loai": "UNG_HO",
     "den": "Giả thuyết có người thứ ba tại hiện trường",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "24_ba-johny#L3"
+      "11_michael#L10"
+    ]
+  },
+  {
+    "tu": "Cửa sổ có thể do kẻ đột nhập nhưng cũng có thể nạn nhân mở cho mát",
+    "loai": "UNG_HO",
+    "den": "Giả thuyết nạn nhân tự mở cửa sổ",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "11_michael#L10"
+    ]
+  },
+  {
+    "tu": "Michael",
+    "loai": "KHAI_RANG",
+    "den": "Thấy 15 phút giữa hai tiếng súng là bất thường nhưng chưa giải thích được",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "11_michael#L11"
+    ]
+  },
+  {
+    "tu": "Michael",
+    "loai": "KHAI_RANG",
+    "den": "Không biết chi tiết pháp y và bảo người chơi hỏi Edward",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "11_michael#L12"
+    ]
+  },
+  {
+    "tu": "Michael",
+    "loai": "KHAI_RANG",
+    "den": "Không biết ai có thể là kẻ đột nhập",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "11_michael#L13"
     ]
   },
   {
@@ -989,7 +410,7 @@
     "den": "Vết cháy và tóc cháy trên thi thể Danie",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L1"
+      "12_edward#L1"
     ]
   },
   {
@@ -998,16 +419,16 @@
     "den": "Danie bị bắn",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L1"
+      "12_edward#L1"
     ]
   },
   {
     "tu": "Edward",
     "loai": "KHAI_RANG",
-    "den": "Danie bị bắn ở khoảng cách gần dưới 10cm",
+    "den": "Danie bị bắn ở khoảng cách dưới 10 cm",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L1"
+      "12_edward#L1"
     ]
   },
   {
@@ -1016,26 +437,16 @@
     "den": "Vết đạn xuyên bụng Danie",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L2"
+      "12_edward#L2"
     ]
   },
   {
-    "tu": "Khẩu súng",
-    "loai": "GAY_RA",
+    "tu": "Vết đạn xuyên bụng Danie",
+    "loai": "MANH_MOI_CHO",
     "den": "Danie bị bắn",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L1",
-      "25_phap-y#L2"
-    ]
-  },
-  {
-    "tu": "Danie",
-    "loai": "LA_NAN_NHAN_TRONG",
-    "den": "Danie bị bắn",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "25_phap-y#L2"
+      "12_edward#L2"
     ]
   },
   {
@@ -1045,7 +456,7 @@
     "trang_thai": "xac_nhan",
     "phu_dinh": true,
     "nguon_chunk": [
-      "25_phap-y#L3"
+      "12_edward#L3"
     ]
   },
   {
@@ -1055,43 +466,25 @@
     "trang_thai": "xac_nhan",
     "phu_dinh": true,
     "nguon_chunk": [
-      "25_phap-y#L3"
+      "12_edward#L3"
     ]
   },
   {
     "tu": "Edward",
     "loai": "KHAI_RANG",
-    "den": "Trên tay Danie không có dấu ẩu đả và không có dấu hiệu cầm súng",
+    "den": "Thấy trên tay Danie không có dấu ẩu đả và không có dấu hiệu cầm súng",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L3"
+      "12_edward#L3"
     ]
   },
   {
-    "tu": "Trên tay Danie không có dấu ẩu đả và không có dấu hiệu cầm súng",
+    "tu": "Thấy trên tay Danie không có dấu ẩu đả và không có dấu hiệu cầm súng",
     "loai": "MAU_THUAN",
     "den": "Giả thuyết Danie tự sát hoặc chống cự",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L3"
-    ]
-  },
-  {
-    "tu": "Edward",
-    "loai": "KHAI_RANG",
-    "den": "Dấu vân tay có thể tiết lộ thêm thông tin",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "25_phap-y#L3"
-    ]
-  },
-  {
-    "tu": "Dấu vân tay",
-    "loai": "MANH_MOI_CHO",
-    "den": "Vụ án Chris–Danie",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "25_phap-y#L3"
+      "12_edward#L3"
     ]
   },
   {
@@ -1100,16 +493,7 @@
     "den": "Vết thương cũ trên tay Danie",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L4"
-    ]
-  },
-  {
-    "tu": "Vết thương cũ trên tay Danie",
-    "loai": "XAY_RA_VAO",
-    "den": "Nhiều năm trước",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "25_phap-y#L4"
+      "12_edward#L4"
     ]
   },
   {
@@ -1118,16 +502,16 @@
     "den": "Lưỡi dao",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "25_phap-y#L4"
+      "12_edward#L4"
     ]
   },
   {
     "tu": "Edward",
     "loai": "KHAI_RANG",
-    "den": "Có thể ai đó hoặc chính Danie đã dùng lưỡi dao gây tổn thương cho Danie nhiều lần",
+    "den": "Không xác định được vết thương cũ trên tay Danie do người khác hay do chính Danie gây ra",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "25_phap-y#L4"
+      "12_edward#L4"
     ]
   },
   {
@@ -1136,61 +520,43 @@
     "den": "Nồng độ cồn cao",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L5"
+      "12_edward#L5"
     ]
   },
   {
     "tu": "Thi thể Chris",
     "loai": "CO_DAU_HIEU",
-    "den": "Vết đạn trên trán Chris",
+    "den": "Vết đạn ở thái dương phải của Chris",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L6"
+      "12_edward#L6"
     ]
   },
   {
-    "tu": "Khẩu súng",
-    "loai": "GAY_RA",
+    "tu": "Vết đạn ở thái dương phải của Chris",
+    "loai": "MANH_MOI_CHO",
     "den": "Chris bị bắn vào đầu",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L6"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "LA_NAN_NHAN_TRONG",
-    "den": "Chris bị bắn vào đầu",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "25_phap-y#L6"
-    ]
-  },
-  {
-    "tu": "Vết đạn trên trán Chris",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết Chris tự bắn mình",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "25_phap-y#L6"
+      "12_edward#L6"
     ]
   },
   {
     "tu": "Thi thể Chris",
     "loai": "CO_DAU_HIEU",
-    "den": "Vết vỡ hộp sọ bên trái đầu Chris",
+    "den": "Vết thoát đạn bên trái đầu Chris",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L7"
+      "12_edward#L7"
     ]
   },
   {
-    "tu": "Edward",
-    "loai": "KHAI_RANG",
-    "den": "Vết vỡ thứ hai trên hộp sọ Chris là vết đạn bay ra",
-    "trang_thai": "suy_doan",
+    "tu": "Vết thoát đạn bên trái đầu Chris",
+    "loai": "MANH_MOI_CHO",
+    "den": "Chris bị bắn vào đầu",
+    "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L7"
+      "12_edward#L7"
     ]
   },
   {
@@ -1199,7 +565,7 @@
     "den": "Dấu vết cầm súng trên tay trái Chris",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L8"
+      "12_edward#L8"
     ]
   },
   {
@@ -1208,28 +574,61 @@
     "den": "Khẩu súng",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L8"
-    ],
-    "thuoc_tinh": {
-      "vi_tri": "tay trái"
-    }
-  },
-  {
-    "tu": "Dấu vết cầm súng trên tay trái Chris",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết Chris tự bắn mình",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "25_phap-y#L8"
+      "12_edward#L8"
     ]
   },
   {
-    "tu": "Dấu vết cầm súng trên tay trái Chris",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết giết người rồi tự sát",
+    "tu": "Khẩu súng",
+    "loai": "CO_DAU_HIEU",
+    "den": "Dấu vân tay của Chris trên khẩu súng",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L8"
+      "12_edward#L9"
+    ]
+  },
+  {
+    "tu": "Dấu vân tay của Chris trên khẩu súng",
+    "loai": "CO_DAU_HIEU",
+    "den": "Rõ và gọn bất thường",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "12_edward#L9"
+    ]
+  },
+  {
+    "tu": "Edward",
+    "loai": "KHAI_RANG",
+    "den": "Thấy dấu vân tay của Chris trên khẩu súng rõ và gọn bất thường, như thể súng được ấn vào tay Chris",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "12_edward#L9"
+    ]
+  },
+  {
+    "tu": "Thấy dấu vân tay của Chris trên khẩu súng rõ và gọn bất thường, như thể súng được ấn vào tay Chris",
+    "loai": "MAU_THUAN",
+    "den": "Giả thuyết Chris tự bắn mình",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "12_edward#L9"
+    ]
+  },
+  {
+    "tu": "Edward",
+    "loai": "KHAI_RANG",
+    "den": "Một người tự bắn bằng tay trái rất khó tạo ra vết đạn ở thái dương phải",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "12_edward#L10"
+    ]
+  },
+  {
+    "tu": "Một người tự bắn bằng tay trái rất khó tạo ra vết đạn ở thái dương phải",
+    "loai": "MAU_THUAN",
+    "den": "Giả thuyết Chris tự bắn mình",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "12_edward#L10"
     ]
   },
   {
@@ -1238,495 +637,166 @@
     "den": "Nồng độ cồn cao",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L9"
+      "12_edward#L11"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "CO_DAC_DIEM",
+    "den": "Say đến gần như bất tỉnh",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "12_edward#L11"
     ]
   },
   {
     "tu": "Edward",
     "loai": "KHAI_RANG",
-    "den": "Không chắc chắn Chris là người bắn Danie",
+    "den": "Không tìm thấy dấu vân tay lạ nào ở hiện trường ngoài dấu vân tay của hai nạn nhân",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L10"
+      "12_edward#L12"
     ]
   },
   {
-    "tu": "Không chắc chắn Chris là người bắn Danie",
-    "loai": "MAU_THUAN",
-    "den": "Giả thuyết giết người rồi tự sát",
+    "tu": "Tay nắm cửa",
+    "loai": "CO_DAU_HIEU",
+    "den": "Vết mờ giống vết găng tay",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "25_phap-y#L10"
+      "12_edward#L13"
     ]
   },
   {
-    "tu": "Không chắc chắn Chris là người bắn Danie",
+    "tu": "Bệ cửa sổ",
+    "loai": "CO_DAU_HIEU",
+    "den": "Vết mờ giống vết găng tay",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "12_edward#L13"
+    ]
+  },
+  {
+    "tu": "Bệ cửa sổ",
+    "loai": "NAM_TRONG",
+    "den": "Cửa sổ",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "12_edward#L13"
+    ]
+  },
+  {
+    "tu": "Tay nắm cửa",
+    "loai": "CO_MAT_TAI",
+    "den": "Ngôi nhà nạn nhân",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "12_edward#L13"
+    ]
+  },
+  {
+    "tu": "Edward",
+    "loai": "KHAI_RANG",
+    "den": "Không chắc Chris là người đã bắn Danie và cho rằng khó kết luận chính xác",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "12_edward#L14"
+    ]
+  },
+  {
+    "tu": "Edward",
+    "loai": "KHAI_RANG",
+    "den": "Các dấu vết phù hợp với khả năng có người khác ở hiện trường nhưng không tự kết luận có người thứ ba",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "12_edward#L15"
+    ]
+  },
+  {
+    "tu": "Các dấu vết phù hợp với khả năng có người khác ở hiện trường nhưng không tự kết luận có người thứ ba",
     "loai": "UNG_HO",
     "den": "Giả thuyết có người thứ ba tại hiện trường",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "25_phap-y#L10"
+      "12_edward#L15"
     ]
   },
   {
-    "tu": "Jack",
-    "loai": "QUEN_BIET",
-    "den": "Chris",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L1"
-    ],
-    "thuoc_tinh": {
-      "muc_do": "bạn thân"
-    }
-  },
-  {
-    "tu": "Jack",
-    "loai": "QUEN_BIET",
-    "den": "Danie",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L1"
-    ],
-    "thuoc_tinh": {
-      "muc_do": "bạn thân"
-    }
-  },
-  {
-    "tu": "Jack",
-    "loai": "LAM_CHU",
-    "den": "Tiệm sửa xe của Jack",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L2"
-    ]
-  },
-  {
-    "tu": "Jack",
-    "loai": "CHUNG_KIEN",
-    "den": "Chuyến thăm của Jack tối hôm trước án mạng",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L3"
-    ]
-  },
-  {
-    "tu": "Jack",
-    "loai": "CO_MAT_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L3",
-      "26_jack#L7"
-    ]
-  },
-  {
-    "tu": "Chuyến thăm của Jack tối hôm trước án mạng",
-    "loai": "XAY_RA_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L3"
-    ]
-  },
-  {
-    "tu": "Chuyến thăm của Jack tối hôm trước án mạng",
-    "loai": "XAY_RA_VAO",
-    "den": "Tối hôm trước án mạng",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L3"
-    ]
-  },
-  {
-    "tu": "Cặp đôi Chris–Danie",
-    "loai": "SO_HUU",
-    "den": "Xe của cặp đôi Chris–Danie",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L3"
-    ]
-  },
-  {
-    "tu": "Jack",
-    "loai": "SUA_CHUA",
-    "den": "Xe của cặp đôi Chris–Danie",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L3",
-      "26_jack#L6",
-      "26_jack#L7"
-    ],
-    "thuoc_tinh": {
-      "muc_dich": "thăm hỏi Chris và Danie và sửa chữa chiếc xe",
-      "tan_suat": "thường xuyên, mỗi khi xe của Chris và Danie gặp sự cố"
-    }
-  },
-  {
-    "tu": "Jack",
+    "tu": "Edward",
     "loai": "KHAI_RANG",
-    "den": "Tối hôm trước án mạng Chris và Danie vẫn hòa thuận",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L4"
-    ]
-  },
-  {
-    "tu": "Tối hôm trước án mạng Chris và Danie vẫn hòa thuận",
-    "loai": "MAU_THUAN",
-    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L4"
-    ]
-  },
-  {
-    "tu": "Jack",
-    "loai": "KHAI_RANG",
-    "den": "Chris và Danie không tự sát",
+    "den": "Nếu Chris thuận tay phải thì giả thuyết Chris tự sát càng khó đứng vững",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "26_jack#L5"
+      "12_edward#L16"
+    ],
+    "mo_khoa": [
+      "edward-tay-phai"
     ]
   },
   {
-    "tu": "Chris và Danie không tự sát",
-    "loai": "MAU_THUAN",
-    "den": "Giả thuyết giết người rồi tự sát",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "26_jack#L5"
-    ]
-  },
-  {
-    "tu": "Chris và Danie không tự sát",
+    "tu": "Nếu Chris thuận tay phải thì giả thuyết Chris tự sát càng khó đứng vững",
     "loai": "MAU_THUAN",
     "den": "Giả thuyết Chris tự bắn mình",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "26_jack#L5"
+      "12_edward#L16"
+    ],
+    "mo_khoa": [
+      "edward-tay-phai"
     ]
   },
   {
-    "tu": "Chris và Danie không tự sát",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết có người thứ ba tại hiện trường",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "26_jack#L5"
-    ]
-  },
-  {
-    "tu": "James",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Cảnh sát",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "10_chung_canh-sat#L1"
-    ]
-  },
-  {
-    "tu": "Michael",
-    "loai": "THANH_VIEN_CUA",
-    "den": "Cảnh sát",
-    "trang_thai": "xac_nhan",
-    "nguon_chunk": [
-      "10_chung_canh-sat#L1"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
+    "tu": "Edward",
     "loai": "KHAI_RANG",
-    "den": "Chris là một người chồng tệ",
-    "trang_thai": "tin_don",
+    "den": "Chỉ ước lượng thời điểm tử vong quanh 21:00 và lấy giờ cụ thể từ lời khai của hàng xóm",
+    "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "10_chung_canh-sat#L1"
-    ],
-    "thuoc_tinh": {
-      "nguoi_nghe": "Cảnh sát"
-    }
-  },
-  {
-    "tu": "Chris là một người chồng tệ",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "10_chung_canh-sat#L1"
+      "12_edward#L17"
     ]
   },
   {
-    "tu": "Cảnh sát",
-    "loai": "CHUNG_KIEN",
-    "den": "Tiếng súng thứ nhất",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "10_chung_canh-sat#L2"
-    ],
-    "thuoc_tinh": {
-      "giac_quan": "thính giác"
-    }
-  },
-  {
-    "tu": "Cảnh sát",
-    "loai": "CHUNG_KIEN",
-    "den": "Tiếng súng thứ hai",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "10_chung_canh-sat#L2"
-    ],
-    "thuoc_tinh": {
-      "giac_quan": "thính giác"
-    }
-  },
-  {
-    "tu": "Cảnh sát",
+    "tu": "Edward",
     "loai": "KHAI_RANG",
-    "den": "Có hai tiếng súng lúc 21h cách nhau 15 phút",
+    "den": "Chưa từng quen Chris khi Chris còn sống nên không biết Chris thuận tay nào",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "10_chung_canh-sat#L2"
+      "12_edward#L18"
     ]
   },
   {
-    "tu": "Lúc 21h",
-    "loai": "DANH_DAU",
-    "den": "Có hai tiếng súng lúc 21h cách nhau 15 phút",
+    "tu": "Edward",
+    "loai": "KHAI_RANG",
+    "den": "Không biết ai đã để lại những vết mờ giống găng tay ở tay nắm cửa và bệ cửa sổ",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "10_chung_canh-sat#L2"
+      "12_edward#L19"
     ]
   },
   {
-    "tu": "Có hai tiếng súng lúc 21h cách nhau 15 phút",
-    "loai": "MAU_THUAN",
-    "den": "Giả thuyết giết người rồi tự sát",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "10_chung_canh-sat#L2"
-    ],
-    "thuoc_tinh": {
-      "mo_ta": "Một người tự sát sau khi bắn người kia thì khó có khoảng cách 15 phút giữa hai phát."
-    }
-  },
-  {
-    "tu": "Lúc 21h",
-    "loai": "NAM_TRONG",
-    "den": "Đêm xảy ra án mạng",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "10_chung_canh-sat#L2",
-      "10_chung_canh-sat#L3"
-    ]
-  },
-  {
-    "tu": "Vụ án Chris–Danie",
-    "loai": "XAY_RA_VAO",
-    "den": "Lúc 21h",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "10_chung_canh-sat#L3"
-    ]
-  },
-  {
-    "tu": "Cửa sổ mở ở hiện trường",
-    "loai": "DUOC_TIM_THAY_TAI",
+    "tu": "Cặp đôi Chris–Danie",
+    "loai": "SONG_TAI",
     "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "13_james#L1",
-      "14_michael#L1"
-    ]
-  },
-  {
-    "tu": "James",
-    "loai": "KHAI_RANG",
-    "den": "Cửa sổ do nạn nhân mở ra rồi quên khóa",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "13_james#L1"
-    ]
-  },
-  {
-    "tu": "Cửa sổ do nạn nhân mở ra rồi quên khóa",
-    "loai": "MAU_THUAN",
-    "den": "Giả thuyết có người thứ ba tại hiện trường",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "13_james#L1"
-    ]
-  },
-  {
-    "tu": "James",
-    "loai": "KHAI_RANG",
-    "den": "Chris giết Danie rồi sau đó Chris tự sát",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "13_james#L2"
-    ]
-  },
-  {
-    "tu": "Chris giết Danie rồi sau đó Chris tự sát",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết giết người rồi tự sát",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "13_james#L2"
-    ]
-  },
-  {
-    "tu": "Chris",
-    "loai": "GAY_RA",
-    "den": "Vụ án Chris–Danie",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L6",
-      "13_james#L2",
-      "14_michael#L2"
-    ]
-  },
-  {
-    "tu": "James",
-    "loai": "KHAI_RANG",
-    "den": "James không biết thêm thông tin nào khác về vụ án",
     "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "13_james#L3"
+      "20_wills#L1"
     ]
   },
   {
-    "tu": "Michael",
-    "loai": "KHAI_RANG",
-    "den": "Có thể có kẻ đột nhập qua cửa sổ nhưng không tìm thấy dấu vết",
-    "trang_thai": "suy_doan",
+    "tu": "Wills",
+    "loai": "SONG_TAI",
+    "den": "Nhà của Wills",
+    "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "14_michael#L1"
+      "20_wills#L1"
     ]
   },
   {
-    "tu": "Michael",
-    "loai": "KHAI_RANG",
-    "den": "Có thể nạn nhân đã mở cửa sổ cho thoáng",
-    "trang_thai": "suy_doan",
+    "tu": "Wills",
+    "loai": "THANH_VIEN_CUA",
+    "den": "Người dân khu phố",
+    "trang_thai": "xac_nhan",
     "nguon_chunk": [
-      "14_michael#L1"
-    ]
-  },
-  {
-    "tu": "Có thể có kẻ đột nhập qua cửa sổ nhưng không tìm thấy dấu vết",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết có người thứ ba tại hiện trường",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "14_michael#L1"
-    ]
-  },
-  {
-    "tu": "Cửa sổ mở ở hiện trường",
-    "loai": "MANH_MOI_CHO",
-    "den": "Giả thuyết có người thứ ba tại hiện trường",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "14_michael#L1"
-    ]
-  },
-  {
-    "tu": "Michael",
-    "loai": "KHAI_RANG",
-    "den": "Có thể Chris giết Danie rồi sau đó Chris tự sát",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "14_michael#L2"
-    ]
-  },
-  {
-    "tu": "Có thể Chris giết Danie rồi sau đó Chris tự sát",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết giết người rồi tự sát",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "14_michael#L2"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "KHAI_RANG",
-    "den": "Chris và Danie kỳ dị vì thường khóa mình trong nhà",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L3"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "KHAI_RANG",
-    "den": "Chris và Danie hay khóa mình trong nhà vì có cãi nhau",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L4"
-    ]
-  },
-  {
-    "tu": "Chris và Danie hay khóa mình trong nhà vì có cãi nhau",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L4"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "KHAI_RANG",
-    "den": "Nghe đồn Chris từng đánh Danie",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L4"
-    ]
-  },
-  {
-    "tu": "Nghe đồn Chris từng đánh Danie",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết Chris mất kiểm soát",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L4"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "KHAI_RANG",
-    "den": "Có hai tiếng súng vào tối hôm trước ngày án mạng",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L5"
-    ]
-  },
-  {
-    "tu": "Tối hôm trước án mạng",
-    "loai": "DANH_DAU",
-    "den": "Có hai tiếng súng vào tối hôm trước ngày án mạng",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L5"
-    ]
-  },
-  {
-    "tu": "Người dân khu phố",
-    "loai": "KHAI_RANG",
-    "den": "Chris đã phũ phàng giết Danie rồi tự sát",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L6"
-    ]
-  },
-  {
-    "tu": "Chris đã phũ phàng giết Danie rồi tự sát",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết giết người rồi tự sát",
-    "trang_thai": "tin_don",
-    "nguon_chunk": [
-      "11_chung_tin-don-tieng-la-het#L6"
+      "20_wills#L1"
     ]
   },
   {
@@ -1735,47 +805,442 @@
     "den": "Cãi nhau giữa Chris và Danie",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "20_wills#L3"
-    ],
-    "thuoc_tinh": {
-      "giac_quan": "thính giác",
-      "tan_suat": "mỗi buổi tối"
-    }
+      "20_wills#L2"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "GAY_RA",
+    "den": "Cãi nhau giữa Chris và Danie",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "20_wills#L2",
+      "21_brad#L7"
+    ]
+  },
+  {
+    "tu": "Danie",
+    "loai": "GAY_RA",
+    "den": "Cãi nhau giữa Chris và Danie",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "20_wills#L2",
+      "21_brad#L7"
+    ]
   },
   {
     "tu": "Wills",
     "loai": "KHAI_RANG",
-    "den": "Thường xuyên có tiếng cãi vã từ nhà Chris và Danie mỗi buổi tối",
+    "den": "Nghe tiếng Chris và Danie to tiếng với nhau gần như mỗi tối",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "20_wills#L2"
+    ]
+  },
+  {
+    "tu": "Nghe tiếng Chris và Danie to tiếng với nhau gần như mỗi tối",
+    "loai": "UNG_HO",
+    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "20_wills#L2"
+    ]
+  },
+  {
+    "tu": "Wills",
+    "loai": "KHAI_RANG",
+    "den": "Đêm qua trời mưa rất lớn",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
       "20_wills#L3"
     ]
   },
   {
-    "tu": "Thường xuyên có tiếng cãi vã từ nhà Chris và Danie mỗi buổi tối",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
+    "tu": "Lúc 21:00",
+    "loai": "NAM_TRONG",
+    "den": "Đêm xảy ra án mạng",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "20_wills#L4"
+    ]
+  },
+  {
+    "tu": "Lúc 21:15",
+    "loai": "NAM_TRONG",
+    "den": "Đêm xảy ra án mạng",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "20_wills#L4"
+    ]
+  },
+  {
+    "tu": "Wills",
+    "loai": "KHAI_RANG",
+    "den": "Thấy lạ vì hai tiếng súng cách nhau tận 15 phút",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "20_wills#L3"
+      "20_wills#L5"
+    ]
+  },
+  {
+    "tu": "Wills",
+    "loai": "GAY_RA",
+    "den": "Cuộc gọi cảnh sát của Wills",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "20_wills#L6"
+    ]
+  },
+  {
+    "tu": "Wills",
+    "loai": "KHAI_RANG",
+    "den": "Chris là một người chồng tồi tệ",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "20_wills#L7"
+    ]
+  },
+  {
+    "tu": "Wills",
+    "loai": "KHAI_RANG",
+    "den": "Chưa từng thấy Chris đánh Danie, chỉ nghe tiếng cãi nhau",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "20_wills#L8"
+    ]
+  },
+  {
+    "tu": "Wills",
+    "loai": "KHAI_RANG",
+    "den": "Chỉ nghe tiếng cãi nhau qua tường và không nghe rõ từng chữ",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "20_wills#L9"
+    ]
+  },
+  {
+    "tu": "Wills",
+    "loai": "CHUNG_KIEN",
+    "den": "Vụ án mạng đêm qua",
+    "trang_thai": "loi_khai",
+    "phu_dinh": true,
+    "nguon_chunk": [
+      "20_wills#L10"
+    ]
+  },
+  {
+    "tu": "Wills",
+    "loai": "KHAI_RANG",
+    "den": "Không biết ai đã nổ súng và không biết có ai ra vào nhà Chris vì mưa to nên không nhìn ra ngoài",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "20_wills#L10"
+    ]
+  },
+  {
+    "tu": "Wills",
+    "loai": "KHAI_RANG",
+    "den": "Không biết gì về kết quả pháp y, chiếc cửa sổ hay khẩu súng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "20_wills#L11"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "QUEN_BIET",
+    "den": "Chris",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L2"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "CO_MAT_TAI",
+    "den": "Trường cấp 3",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L2"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "CO_MAT_TAI",
+    "den": "Trường cấp 3",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L2"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "CO_MAT_TAI",
+    "den": "Trường đại học",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L2"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "CO_MAT_TAI",
+    "den": "Trường đại học",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L2"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "CO_DAC_DIEM",
+    "den": "Tham vọng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L3"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "CO_DAC_DIEM",
+    "den": "Lạc quan",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L3"
     ]
   },
   {
     "tu": "Brad",
     "loai": "KHAI_RANG",
-    "den": "Không tin vụ án là giết người rồi tự sát với Chris là hung thủ",
+    "den": "Chris là người có tham vọng và lạc quan",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L3"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "CO_DAC_DIEM",
+    "den": "Không dễ mất kiểm soát",
     "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "21_brad#L4"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Chris không dễ bị mất kiểm soát",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "21_brad#L4"
+    ]
+  },
+  {
+    "tu": "Chris không dễ bị mất kiểm soát",
+    "loai": "MAU_THUAN",
+    "den": "Giả thuyết Chris mất kiểm soát",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "21_brad#L4"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "CO_DAC_DIEM",
+    "den": "Thuận tay phải",
+    "trang_thai": "loi_khai",
     "nguon_chunk": [
       "21_brad#L5"
     ]
   },
   {
-    "tu": "Không tin vụ án là giết người rồi tự sát với Chris là hung thủ",
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Nghe Chris kể rằng Chris và Danie đang lên kế hoạch đi du lịch cùng nhau",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L6"
+    ]
+  },
+  {
+    "tu": "Nghe Chris kể rằng Chris và Danie đang lên kế hoạch đi du lịch cùng nhau",
+    "loai": "MAU_THUAN",
+    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L6"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Nghe Chris kể rằng những lúc Danie say thì hai người hay to tiếng với nhau",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L7"
+    ]
+  },
+  {
+    "tu": "Danie",
+    "loai": "CO_DAC_DIEM",
+    "den": "Quá khứ khó khăn",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L8"
+    ]
+  },
+  {
+    "tu": "Danie",
+    "loai": "CO_DAC_DIEM",
+    "den": "Từng tự làm đau mình trước khi gặp Chris",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L8"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Nghe Chris kể rằng Chris luôn ở bên chăm sóc Danie",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L9"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Chris và Danie yêu nhau sâu đậm",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L10"
+    ]
+  },
+  {
+    "tu": "Chris và Danie yêu nhau sâu đậm",
+    "loai": "MAU_THUAN",
+    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L10"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Không tin Chris từng đánh Danie và cho rằng đó là lời đồn của hàng xóm",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "21_brad#L11"
+    ]
+  },
+  {
+    "tu": "Không tin Chris từng đánh Danie và cho rằng đó là lời đồn của hàng xóm",
+    "loai": "MAU_THUAN",
+    "den": "Giả thuyết Chris mất kiểm soát",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "21_brad#L11"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "QUEN_BIET",
+    "den": "Danie",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L12"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Chỉ gặp Danie thông qua Chris nên biết rất ít về Danie khi không có Chris",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L12"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Không tin Chris giết Danie rồi tự sát",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "21_brad#L13"
+    ]
+  },
+  {
+    "tu": "Không tin Chris giết Danie rồi tự sát",
     "loai": "MAU_THUAN",
     "den": "Giả thuyết giết người rồi tự sát",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "21_brad#L5"
+      "21_brad#L13"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Không biết chi tiết hiện trường, pháp y, cửa sổ hay giờ của hai tiếng súng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L14"
+    ]
+  },
+  {
+    "tu": "Brad",
+    "loai": "KHAI_RANG",
+    "den": "Không biết Chris có giữ súng hay không",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "21_brad#L15"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "QUEN_BIET",
+    "den": "Chris",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L1"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "QUEN_BIET",
+    "den": "Danie",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L1"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "SUA_CHUA",
+    "den": "Xe của cặp đôi Chris–Danie",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L1"
+    ]
+  },
+  {
+    "tu": "Cặp đôi Chris–Danie",
+    "loai": "SO_HUU",
+    "den": "Xe của cặp đôi Chris–Danie",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L1"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "LAM_CHU",
+    "den": "Tiệm sửa xe của Jack",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L2"
     ]
   },
   {
@@ -1784,153 +1249,418 @@
     "den": "Ngôi nhà nạn nhân",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "26_jack#L3",
-      "26_jack#L6"
+      "22_jack#L3"
     ],
-    "thuoc_tinh": {
-      "tan_suat": "thường xuyên, không chỉ một lần"
-    }
-  },
-  {
-    "tu": "Jack",
-    "loai": "CHUNG_KIEN",
-    "den": "Chuyến ghé của Jack đúng ngày xảy ra vụ án",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "26_jack#L7"
+    "mo_khoa": [
+      "jack-anh"
     ]
   },
   {
-    "tu": "Chuyến ghé của Jack đúng ngày xảy ra vụ án",
+    "tu": "Jack",
+    "loai": "GAY_RA",
+    "den": "Chuyến ghé nhà Chris của Jack",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L3"
+    ],
+    "mo_khoa": [
+      "jack-anh"
+    ]
+  },
+  {
+    "tu": "Chuyến ghé nhà Chris của Jack",
     "loai": "XAY_RA_TAI",
     "den": "Ngôi nhà nạn nhân",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "26_jack#L7"
+      "22_jack#L3"
+    ],
+    "mo_khoa": [
+      "jack-anh"
     ]
   },
   {
-    "tu": "Chuyến ghé của Jack đúng ngày xảy ra vụ án",
+    "tu": "Chuyến ghé nhà Chris của Jack",
     "loai": "XAY_RA_VAO",
-    "den": "Ngày xảy ra vụ án",
+    "den": "Đêm xảy ra án mạng",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "26_jack#L7"
+      "22_jack#L3"
+    ],
+    "mo_khoa": [
+      "jack-anh"
     ]
   },
   {
-    "tu": "Jack",
-    "loai": "KHAI_RANG",
-    "den": "Jack đến nhà Chris và Danie đúng ngày xảy ra vụ án để kiểm tra bảo dưỡng xe",
+    "tu": "Chuyến ghé nhà Chris của Jack",
+    "loai": "XAY_RA_VAO",
+    "den": "Khoảng 20:40–20:50",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "26_jack#L7"
+      "22_jack#L4"
+    ],
+    "mo_khoa": [
+      "jack-gio"
     ]
   },
   {
-    "tu": "Jack đến nhà Chris và Danie đúng ngày xảy ra vụ án để kiểm tra bảo dưỡng xe",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết có người thứ ba tại hiện trường",
-    "trang_thai": "suy_doan",
+    "tu": "Xe của Jack",
+    "loai": "CO_MAT_TAI",
+    "den": "Ngôi nhà nạn nhân",
+    "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "26_jack#L7"
+      "22_jack#L4"
+    ],
+    "mo_khoa": [
+      "jack-gio"
+    ]
+  },
+  {
+    "tu": "Khoảng 20:40–20:50",
+    "loai": "NAM_TRONG",
+    "den": "Đêm xảy ra án mạng",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "22_jack#L4"
+    ],
+    "mo_khoa": [
+      "jack-gio"
+    ]
+  },
+  {
+    "tu": "Xe của Jack",
+    "loai": "XAY_RA_VAO",
+    "den": "Khoảng 20:40–20:50",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L5"
+    ],
+    "mo_khoa": [
+      "jack-gio"
     ]
   },
   {
     "tu": "Jack",
     "loai": "SO_HUU",
-    "den": "Xe màu đỏ của Jack",
+    "den": "Xe của Jack",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "26_jack#L8"
+      "22_jack#L6"
     ]
   },
   {
     "tu": "Jack",
     "loai": "KHAI_RANG",
-    "den": "Xe của Jack màu đỏ, cùng màu với chiếc xe trong tấm ảnh",
+    "den": "Thấy Chris và Danie đã uống khá nhiều rượu nhưng không cãi nhau",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "26_jack#L8"
+      "22_jack#L7"
+    ],
+    "mo_khoa": [
+      "jack-gio"
     ]
   },
   {
     "tu": "Tấm ảnh chiếc xe",
     "loai": "GHI_LAI",
-    "den": "Chiếc xe màu đỏ đậu trước ngôi nhà nạn nhân",
+    "den": "Xe của Jack",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L5",
-      "23_johny#L6",
-      "26_jack#L7",
-      "26_jack#L8"
-    ]
-  },
-  {
-    "tu": "Chiếc xe màu đỏ đậu trước ngôi nhà nạn nhân",
-    "loai": "CO_MAT_TAI",
-    "den": "Ngôi nhà nạn nhân",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "23_johny#L5",
-      "26_jack#L7"
-    ]
-  },
-  {
-    "tu": "Johny",
-    "loai": "KHAI_RANG",
-    "den": "Chris và Danie chết trong một vụ tự sát",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "23_johny#L1"
-    ]
-  },
-  {
-    "tu": "Chris và Danie chết trong một vụ tự sát",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết giết người rồi tự sát",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "23_johny#L1"
-    ]
-  },
-  {
-    "tu": "Johny",
-    "loai": "QUEN_BIET",
-    "den": "Chris",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "23_johny#L2"
+      "22_jack#L8"
     ],
-    "thuoc_tinh": {
-      "muc_do": "quen biết"
-    }
-  },
-  {
-    "tu": "Johny",
-    "loai": "KHAI_RANG",
-    "den": "Chris là một gã tồi tệ và bạo lực",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "23_johny#L2"
+    "mo_khoa": [
+      "jack-gio"
     ]
   },
   {
-    "tu": "Chris là một gã tồi tệ và bạo lực",
+    "tu": "Tấm ảnh chiếc xe",
+    "loai": "XAY_RA_VAO",
+    "den": "Khoảng 20:40–20:50",
+    "trang_thai": "suy_doan",
+    "nguon_chunk": [
+      "22_jack#L8"
+    ],
+    "mo_khoa": [
+      "jack-gio"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "KHAI_RANG",
+    "den": "Không nhìn thấy ai chụp tấm ảnh chiếc xe của mình vì trời mưa và tối",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L8"
+    ],
+    "mo_khoa": [
+      "jack-gio"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "KHAI_RANG",
+    "den": "Mình chỉ ghé xem xe và không liên quan gì đến vụ án",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L9"
+    ],
+    "mo_khoa": [
+      "jack-anh"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "KHAI_RANG",
+    "den": "Sợ bị nghi ngờ vì có thể là người ngoài cuối cùng đã gặp Chris và Danie khi họ còn sống",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L10"
+    ],
+    "mo_khoa": [
+      "jack-anh"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "KHAI_RANG",
+    "den": "Không biết ai đã chụp tấm ảnh chiếc xe của mình trước nhà Chris",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L11"
+    ],
+    "mo_khoa": [
+      "jack-anh"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "CO_MAT_TAI",
+    "den": "Tiệm sửa xe của Jack",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L12"
+    ],
+    "mo_khoa": [
+      "jack-gio"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "KHAI_RANG",
+    "den": "Đã về tiệm sau 20:50 nên không biết chuyện xảy ra sau đó và không nghe tiếng súng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L12"
+    ],
+    "mo_khoa": [
+      "jack-gio"
+    ]
+  },
+  {
+    "tu": "Jack",
+    "loai": "KHAI_RANG",
+    "den": "Không biết chi tiết hiện trường hay kết quả pháp y",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "22_jack#L13"
+    ]
+  },
+  {
+    "tu": "Cặp đôi Chris–Danie",
+    "loai": "SONG_TAI",
+    "den": "Khu phố",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L1"
+    ]
+  },
+  {
+    "tu": "Thomas",
+    "loai": "THANH_VIEN_CUA",
+    "den": "Người dân khu phố",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L1"
+    ]
+  },
+  {
+    "tu": "Daniel",
+    "loai": "THANH_VIEN_CUA",
+    "den": "Người dân khu phố",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L1"
+    ]
+  },
+  {
+    "tu": "Người dân khu phố",
+    "loai": "KHAI_RANG",
+    "den": "Tối qua có hai tiếng súng nhưng không rõ giờ",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L2"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "CO_DAC_DIEM",
+    "den": "Kỳ dị",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L3"
+    ]
+  },
+  {
+    "tu": "Danie",
+    "loai": "CO_DAC_DIEM",
+    "den": "Kỳ dị",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L3"
+    ]
+  },
+  {
+    "tu": "Người dân khu phố",
+    "loai": "CO_THAI_DO_VOI",
+    "den": "Cặp đôi Chris–Danie",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L3"
+    ]
+  },
+  {
+    "tu": "Người dân khu phố",
+    "loai": "KHAI_RANG",
+    "den": "Chris và Danie khóa mình trong nhà vì hay cãi nhau",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L3"
+    ]
+  },
+  {
+    "tu": "Chris và Danie khóa mình trong nhà vì hay cãi nhau",
+    "loai": "UNG_HO",
+    "den": "Giả thuyết cặp đôi Chris–Danie bất hòa",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L3"
+    ]
+  },
+  {
+    "tu": "Chris",
+    "loai": "BAO_LUC_VOI",
+    "den": "Danie",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L4"
+    ]
+  },
+  {
+    "tu": "Người dân khu phố",
+    "loai": "KHAI_RANG",
+    "den": "Chris từng đánh Danie",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L4"
+    ]
+  },
+  {
+    "tu": "Chris từng đánh Danie",
     "loai": "UNG_HO",
     "den": "Giả thuyết Chris mất kiểm soát",
-    "trang_thai": "suy_doan",
+    "trang_thai": "tin_don",
     "nguon_chunk": [
-      "23_johny#L2"
+      "30_tin-don-khu-pho#L4"
+    ]
+  },
+  {
+    "tu": "Người dân khu phố",
+    "loai": "KHAI_RANG",
+    "den": "Chris đã giết Danie rồi tự sát",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L5"
+    ]
+  },
+  {
+    "tu": "Chris đã giết Danie rồi tự sát",
+    "loai": "UNG_HO",
+    "den": "Giả thuyết giết người rồi tự sát",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L5"
+    ]
+  },
+  {
+    "tu": "Thomas",
+    "loai": "KHAI_RANG",
+    "den": "Không biết chi tiết hiện trường, kết quả pháp y, chiếc cửa sổ hay khẩu súng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L6"
+    ]
+  },
+  {
+    "tu": "Daniel",
+    "loai": "KHAI_RANG",
+    "den": "Không biết chi tiết hiện trường, kết quả pháp y, chiếc cửa sổ hay khẩu súng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "30_tin-don-khu-pho#L6"
+    ]
+  },
+  {
+    "tu": "Thomas",
+    "loai": "KHAI_RANG",
+    "den": "Kể lại tin đồn Chris từng đánh Danie như một chuyện chắc chắn",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "31_thomas#L1"
+    ]
+  },
+  {
+    "tu": "Thomas",
+    "loai": "KHAI_RANG",
+    "den": "Người trong khu ai cũng nói Chris đánh Danie nhưng không nêu được ai tận mắt thấy",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "31_thomas#L2"
+    ]
+  },
+  {
+    "tu": "Thomas",
+    "loai": "KHAI_RANG",
+    "den": "Biết Johny là cậu thanh niên hay đi chụp ảnh trong khu phố",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "31_thomas#L3"
+    ]
+  },
+  {
+    "tu": "Daniel",
+    "loai": "KHAI_RANG",
+    "den": "Nghe nói Chris từng đánh Danie và kể lại như một lời đồn chứ không khẳng định",
+    "trang_thai": "tin_don",
+    "nguon_chunk": [
+      "32_daniel#L1"
     ]
   },
   {
     "tu": "Johny",
-    "loai": "CO_DAC_DIEM",
-    "den": "Lịch sự",
+    "loai": "KHAI_RANG",
+    "den": "Nhận ra người chơi là thám tử vì đã thấy người chơi ở hiện trường",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L3"
+      "40_johny#L1"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Làm rơi mấy tấm ảnh, lúng túng và cảm ơn người chơi đã nhặt giúp",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L2"
     ]
   },
   {
@@ -1939,7 +1669,12 @@
     "den": "Thích chụp ảnh",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L4"
+      "40_johny#L3",
+      "41_margaret#L8"
+    ],
+    "mo_khoa": [
+      "johny-anh",
+      "margaret-gia-dinh"
     ]
   },
   {
@@ -1948,10 +1683,36 @@
     "den": "Máy ảnh của Johny",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L4",
-      "23_johny#L6",
-      "23_johny#L9",
-      "23_johny#L10"
+      "40_johny#L3",
+      "41_margaret#L8"
+    ],
+    "mo_khoa": [
+      "johny-anh",
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Tấm ảnh chiếc xe",
+    "loai": "GHI_LAI",
+    "den": "Ngôi nhà nạn nhân",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L3"
+    ],
+    "mo_khoa": [
+      "johny-anh"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Mình tình cờ chụp trúng nhà Chris và không để ý đến chiếc xe trong ảnh",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L3"
+    ],
+    "mo_khoa": [
+      "johny-anh"
     ]
   },
   {
@@ -1960,96 +1721,94 @@
     "den": "Nhà Johny",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L7"
-    ]
-  },
-  {
-    "tu": "Johny",
-    "loai": "SO_HUU",
-    "den": "Tấm ảnh chiếc xe",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "23_johny#L5",
-      "23_johny#L6"
-    ],
-    "thuoc_tinh": {
-      "mo_ta": "Johny là người chụp tấm ảnh; người chơi đã nhặt được nó."
-    }
-  },
-  {
-    "tu": "Tấm ảnh chiếc xe",
-    "loai": "MANH_MOI_CHO",
-    "den": "Giả thuyết có người thứ ba tại hiện trường",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "23_johny#L5"
-    ]
-  },
-  {
-    "tu": "Tấm ảnh chiếc xe",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết Johny theo dõi cặp đôi Chris–Danie",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "23_johny#L5"
-    ]
-  },
-  {
-    "tu": "Johny",
-    "loai": "KHAI_RANG",
-    "den": "Johny chỉ vô tình chụp tấm ảnh chiếc xe để thử máy ảnh",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "23_johny#L6"
-    ]
-  },
-  {
-    "tu": "Johny chỉ vô tình chụp tấm ảnh chiếc xe để thử máy ảnh",
-    "loai": "MAU_THUAN",
-    "den": "Giả thuyết Johny theo dõi cặp đôi Chris–Danie",
-    "trang_thai": "suy_doan",
-    "nguon_chunk": [
-      "23_johny#L6"
-    ]
-  },
-  {
-    "tu": "Johny",
-    "loai": "KHAI_RANG",
-    "den": "Johny ở nhà khi vụ án xảy ra",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "23_johny#L7"
-    ]
-  },
-  {
-    "tu": "Thời điểm xảy ra vụ án",
-    "loai": "DANH_DAU",
-    "den": "Johny ở nhà khi vụ án xảy ra",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "23_johny#L7"
+      "40_johny#L4"
     ]
   },
   {
     "tu": "Johny",
     "loai": "CO_CHUNG_CU_NGOAI_PHAM",
-    "den": "Thời điểm xảy ra vụ án",
+    "den": "Đêm xảy ra án mạng",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L7",
-      "23_johny#L8"
-    ],
-    "thuoc_tinh": {
-      "mo_ta": "Theo lời Johny: Johny ở nhà, và tấm ảnh có đồng hồ chỉ đúng thời gian vụ án xảy ra."
-    }
+      "40_johny#L4"
+    ]
   },
   {
     "tu": "Johny",
-    "loai": "SO_HUU",
-    "den": "Tấm ảnh có đồng hồ của Johny",
+    "loai": "KHAI_RANG",
+    "den": "Tối qua mình ở nhà xem bóng",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L8"
+      "40_johny#L4"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "LA_ONG_BA_CUA",
+    "den": "Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L5",
+      "41_margaret#L1"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "SONG_TAI",
+    "den": "Nhà Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L5",
+      "41_margaret#L1"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "SONG_TAI",
+    "den": "Nhà Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L5",
+      "41_margaret#L1"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "THANH_VIEN_CUA",
+    "den": "Gia đình Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L5",
+      "41_margaret#L1"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "THANH_VIEN_CUA",
+    "den": "Gia đình Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L5",
+      "41_margaret#L1"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "CO_CHUNG_CU_NGOAI_PHAM",
+    "den": "Lúc 21:00",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L6",
+      "40_johny#L10"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Giữ lời khai rằng lúc 21:00 mình đang ở nhà xem bóng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L6"
     ]
   },
   {
@@ -2058,17 +1817,7 @@
     "den": "Johny",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L7",
-      "23_johny#L8"
-    ]
-  },
-  {
-    "tu": "Chiếc đồng hồ trong tấm ảnh của Johny",
-    "loai": "NAM_TRONG",
-    "den": "Tấm ảnh có đồng hồ của Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "23_johny#L8"
+      "40_johny#L7"
     ]
   },
   {
@@ -2077,61 +1826,549 @@
     "den": "Tấm ảnh có đồng hồ của Johny",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L8"
+      "40_johny#L7"
     ]
   },
   {
-    "tu": "Thời điểm xảy ra vụ án",
+    "tu": "Ba mẹ Johny",
+    "loai": "LA_CHA_ME_CUA",
+    "den": "Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L8",
+      "41_margaret#L2"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Né tránh câu hỏi về cha mẹ và nói bà đã kể rồi thì thôi",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L8"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Mình chụp phong cảnh mưa vì khu nhà Chris đẹp",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L9"
+    ],
+    "mo_khoa": [
+      "johny-anh"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Vẫn giữ lời khai ban đầu rằng mình ở nhà xem bóng khi vụ án xảy ra",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L10"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Lúng túng khi bị chỉ ra trận bóng đã hết lúc 20:30 mà ảnh 20:58 vẫn chiếu bóng, và nói chắc là xem lại hoặc đồng hồ hỏng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L11"
+    ],
+    "mo_khoa": [
+      "johny-mau-thuan-bong"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Lúng túng khi bị chỉ ra xe của Jack chỉ đậu trước nhà Chris từ 20:40 đến 20:50, và nói mình chụp ảnh đó từ hôm khác",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L12"
+    ],
+    "mo_khoa": [
+      "johny-mau-thuan-xe"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Im lặng và đổi chủ đề khi bị nói rằng bà Margaret thấy đồng hồ phòng khách chạy nhanh 30 phút",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L13"
+    ],
+    "mo_khoa": [
+      "johny-mau-thuan-dong-ho"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "KHAI_RANG",
+    "den": "Mất bình tĩnh khi bị nói hiện trường giống hệt chuyện của cha mẹ mình: 15 phút giữa hai phát súng, bắn vào bụng và súng ở tay trái",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "40_johny#L14"
+    ],
+    "mo_khoa": [
+      "johny-mau-thuan-hien-truong"
+    ]
+  },
+  {
+    "tu": "Ellen",
+    "loai": "THANH_VIEN_CUA",
+    "den": "Gia đình Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L1"
+    ]
+  },
+  {
+    "tu": "Robert",
+    "loai": "CO_DAC_DIEM",
+    "den": "Nghiện rượu",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L2"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Robert",
+    "loai": "BAO_LUC_VOI",
+    "den": "Ellen",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L2"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Robert",
+    "loai": "THANH_VIEN_CUA",
+    "den": "Ba mẹ Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L2"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Ellen",
+    "loai": "THANH_VIEN_CUA",
+    "den": "Ba mẹ Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L2"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Robert",
+    "loai": "THANH_VIEN_CUA",
+    "den": "Gia đình Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L2"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Robert",
+    "loai": "CO_DAC_DIEM",
+    "den": "Thuận tay trái",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L3"
+    ],
+    "mo_khoa": [
+      "margaret-tay-trai"
+    ]
+  },
+  {
+    "tu": "Vụ án của ba mẹ Johny",
+    "loai": "XAY_RA_VAO",
+    "den": "Mười hai năm trước",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L4"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Robert",
+    "loai": "GAY_RA",
+    "den": "Vụ án của ba mẹ Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L4"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Ellen",
+    "loai": "LA_NAN_NHAN_TRONG",
+    "den": "Vụ án của ba mẹ Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L4"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "12 năm trước Robert bắn Ellen vào bụng ở cự ly gần rồi khoảng 15 phút sau tự bắn vào đầu",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L4"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Cảnh sát năm đó kết luận Robert giết vợ rồi tự sát và đóng hồ sơ rất nhanh",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L5"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "CHUNG_KIEN",
+    "den": "Vụ án của ba mẹ Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L6"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "CO_MAT_TAI",
+    "den": "Tủ quần áo trong nhà cũ của Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L6"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Nghe kể rằng Johny trốn trong tủ quần áo, nghe cả hai tiếng súng và đếm từng phút ở giữa",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L6"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Nghe kể rằng chính Johny tìm thấy xác cha mẹ vào sáng hôm sau",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L7"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Johny",
+    "loai": "SO_HUU",
+    "den": "Bài báo cũ về vụ án năm xưa",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L8"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Bài báo cũ về vụ án năm xưa",
+    "loai": "GHI_LAI",
+    "den": "Vụ án của ba mẹ Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L8"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Johny từng nói với Margaret rằng trong 15 phút đó, nếu có ai làm gì thì mẹ đã không chết",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L9"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Johny từng nói với Margaret rằng mẹ cũng có lỗi vì cứ ở lại bao che cho ông ta",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L10"
+    ],
+    "mo_khoa": [
+      "margaret-gia-dinh"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Vài tháng nay Johny hay ra ngoài buổi tối, về nhà ướt mưa và thức khuya rửa ảnh trong phòng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L11"
+    ],
+    "mo_khoa": [
+      "margaret-johny-gan-day"
+    ]
+  },
+  {
+    "tu": "Vài tháng trước đêm án mạng",
     "loai": "DANH_DAU",
-    "den": "Tấm ảnh có đồng hồ của Johny",
+    "den": "Vài tháng nay Johny hay ra ngoài buổi tối, về nhà ướt mưa và thức khuya rửa ảnh trong phòng",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L8"
+      "41_margaret#L11"
+    ],
+    "mo_khoa": [
+      "margaret-johny-gan-day"
     ]
   },
   {
-    "tu": "Johny",
-    "loai": "CO_DAU_VET_CAM",
-    "den": "Máy ảnh của Johny",
-    "trang_thai": "loi_khai",
-    "nguon_chunk": [
-      "23_johny#L9"
-    ]
-  },
-  {
-    "tu": "Johny",
+    "tu": "Margaret",
     "loai": "KHAI_RANG",
-    "den": "Trên máy ảnh không có dấu vân tay của ai khác ngoài Johny",
+    "den": "Johny nhắc nhiều đến một cái nhà có tiếng cãi nhau gần đây và nói nó giống hệt nhà mình ngày xưa",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L9"
+      "41_margaret#L12"
+    ],
+    "mo_khoa": [
+      "margaret-johny-gan-day"
     ]
   },
   {
-    "tu": "Johny",
-    "loai": "KHAI_RANG",
-    "den": "Johny sẵn sàng cho kiểm tra máy ảnh",
+    "tu": "Vài tháng trước đêm án mạng",
+    "loai": "DANH_DAU",
+    "den": "Johny nhắc nhiều đến một cái nhà có tiếng cãi nhau gần đây và nói nó giống hệt nhà mình ngày xưa",
     "trang_thai": "loi_khai",
     "nguon_chunk": [
-      "23_johny#L10"
+      "41_margaret#L12"
+    ],
+    "mo_khoa": [
+      "margaret-johny-gan-day"
     ]
   },
   {
-    "tu": "Johny",
+    "tu": "Margaret",
     "loai": "KHAI_RANG",
-    "den": "Johny không phải hung thủ vì Chris là một gã tồi tệ và bạo lực",
+    "den": "Johny từng nói với Margaret rằng những nhà như thế rồi cũng kết thúc như bố mẹ cháu, không ai làm gì cả",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L13"
+    ],
+    "mo_khoa": [
+      "margaret-johny-gan-day"
+    ]
+  },
+  {
+    "tu": "Ngày giỗ của Ellen",
+    "loai": "XAY_RA_VAO",
+    "den": "Đêm xảy ra án mạng",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L14"
+    ],
+    "mo_khoa": [
+      "margaret-toi-qua"
+    ]
+  },
+  {
+    "tu": "Trước 20:30 đêm án mạng",
+    "loai": "NAM_TRONG",
+    "den": "Đêm xảy ra án mạng",
+    "trang_thai": "xac_nhan",
+    "nguon_chunk": [
+      "41_margaret#L15"
+    ],
+    "mo_khoa": [
+      "margaret-toi-qua"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Uống thuốc ngủ và đi ngủ trước 20:30 nên không biết Johny có ở nhà lúc 21:00 hay không",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L15"
+    ],
+    "mo_khoa": [
+      "margaret-toi-qua"
+    ]
+  },
+  {
+    "tu": "Trước 20:30 đêm án mạng",
+    "loai": "DANH_DAU",
+    "den": "Uống thuốc ngủ và đi ngủ trước 20:30 nên không biết Johny có ở nhà lúc 21:00 hay không",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L15"
+    ],
+    "mo_khoa": [
+      "margaret-toi-qua"
+    ]
+  },
+  {
+    "tu": "Chiếc đồng hồ phòng khách nhà Johny",
+    "loai": "CO_DAU_HIEU",
+    "den": "Chạy nhanh khoảng 30 phút",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L16"
+    ],
+    "mo_khoa": [
+      "margaret-dong-ho"
+    ]
+  },
+  {
+    "tu": "Chiếc đồng hồ phòng khách nhà Johny",
+    "loai": "CO_MAT_TAI",
+    "den": "Nhà Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L16"
+    ],
+    "mo_khoa": [
+      "margaret-dong-ho"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Thấy đồng hồ phòng khách chạy nhanh khoảng 30 phút, đã chỉnh lại, và Johny nói chắc là hết pin",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L16"
+    ],
+    "mo_khoa": [
+      "margaret-dong-ho"
+    ]
+  },
+  {
+    "tu": "Sáng hôm sau",
+    "loai": "DANH_DAU",
+    "den": "Thấy đồng hồ phòng khách chạy nhanh khoảng 30 phút, đã chỉnh lại, và Johny nói chắc là hết pin",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L16"
+    ],
+    "mo_khoa": [
+      "margaret-dong-ho"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Tin Johny là đứa cháu ngoan chỉ bị tổn thương vì chuyện cũ",
     "trang_thai": "suy_doan",
     "nguon_chunk": [
-      "23_johny#L11"
+      "41_margaret#L17"
     ]
   },
   {
-    "tu": "Johny không phải hung thủ vì Chris là một gã tồi tệ và bạo lực",
-    "loai": "UNG_HO",
-    "den": "Giả thuyết giết người rồi tự sát",
-    "trang_thai": "suy_doan",
+    "tu": "Margaret",
+    "loai": "CHUNG_KIEN",
+    "den": "Vụ án mạng đêm qua",
+    "trang_thai": "loi_khai",
+    "phu_dinh": true,
     "nguon_chunk": [
-      "23_johny#L11"
+      "41_margaret#L18"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Chỉ nghe nói có một vụ án mạng trong khu phố và không biết chi tiết pháp y hay hiện trường",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L18"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Không biết cái nhà có tiếng cãi nhau mà Johny nhắc là nhà nào cụ thể",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L19"
+    ],
+    "mo_khoa": [
+      "margaret-johny-gan-day"
+    ]
+  },
+  {
+    "tu": "Đôi găng tay trên bàn của Johny",
+    "loai": "CO_MAT_TAI",
+    "den": "Nhà Johny",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L20"
+    ]
+  },
+  {
+    "tu": "Margaret",
+    "loai": "KHAI_RANG",
+    "den": "Thấy đôi găng tay trên bàn của Johny nhưng không để ý nó dùng để làm gì",
+    "trang_thai": "loi_khai",
+    "nguon_chunk": [
+      "41_margaret#L20"
     ]
   }
 ]

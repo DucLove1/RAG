@@ -21,6 +21,14 @@ namespace RAG.Class.Constants
         public const string RouteLlm = "routeLlm";
 
         public const string Embedding = "embedding";
+
+        /// <summary>
+        /// Lượt LLM chấm khóa mở (gồm cả đọc bảng khóa). Chạy TRƯỚC hai nhánh truy hồi, bên trong
+        /// <see cref="ContextBuild"/>, vì bộ lọc của cả hai nhánh cần kết quả của nó. Vắng mặt hoặc gần bằng 0
+        /// với NPC không có khóa nào — không có điều kiện thì không gọi LLM.
+        /// </summary>
+        public const string UnlockEvaluate = "unlockEvaluate";
+
         public const string VectorSearch = "vectorSearch";
 
         /// <summary>

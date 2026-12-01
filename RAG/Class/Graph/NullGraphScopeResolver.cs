@@ -9,7 +9,7 @@ namespace RAG.Class.Graph
     /// </summary>
     public sealed class NullGraphScopeResolver : IGraphScopeResolver
     {
-        public Task<GraphScope?> ResolveAsync(string npcName, string? stage, CancellationToken cancellationToken = default) =>
+        public Task<GraphScope?> ResolveAsync(string npcName, RevealState reveal, CancellationToken cancellationToken = default) =>
             Task.FromResult<GraphScope?>(GraphScope.Unrestricted(npcName));
     }
 }

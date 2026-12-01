@@ -23,14 +23,14 @@ namespace RAG.Interface
     /// </para>
     /// </summary>
     /// <param name="RelationBudget">Số cạnh tối đa; 0 thì dùng <c>Graph:Search:MaxRelations</c>.</param>
-    /// <param name="Stage">
-    /// Tên stage hiện tại (<c>RequestDto.StageName</c>). Đồ thị trả tri thức của mọi stage ≤ stage
-    /// này. <c>null</c> thì không lọc — hành vi y hệt trước khi có tính năng stage.
+    /// <param name="Reveal">
+    /// Cổng hé lộ của lượt hỏi: đồ thị trả tri thức của mọi stage ≤ stage hiện tại và chỉ những dòng gắn khóa
+    /// đã mở. <c>null</c> thì không lọc — hành vi y hệt trước khi có stage và khóa mở.
     /// </param>
     public sealed record GraphSearchQuery(string NpcName,
                                           string Question,
                                           int RelationBudget,
-                                          string? Stage = null);
+                                          RevealState? Reveal = null);
 
     /// <summary>
     /// Kết quả một lượt truy hồi trên đồ thị.

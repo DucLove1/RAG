@@ -138,7 +138,10 @@ namespace RAG.Class.Ingestion
                         file.FileName,
                         segment.Ordinal is { } ordinal ? ChunkCodes.Build(docId, ordinal) : null,
                         metadata,
-                        segment.Stage));
+                        segment.Stage,
+                        segment.FactId,
+                        segment.ClaimId,
+                        segment.UnlockKey));
                 }
 
                 _logger.LogInformation("Đã cắt {Count} đoạn từ {File} ({DocId}) cho {Npc}.",
@@ -227,6 +230,19 @@ namespace RAG.Class.Ingestion
             // VectorSearchFilter.WithStage khớp nhầm còn tệ hơn là không ghi gì cả.
             if (!string.IsNullOrEmpty(chunk.Stage))
                 payload[PayloadFields.Stage] = chunk.Stage;
+
+            // Mã truy vết cũng của riêng ĐOẠN (tiền tố [fact:...] / [claim:...]) và cùng quy ước với stage:
+            // không ghi khi null, để payload của chunk không gắn mã giữ nguyên hình dạng cũ.
+            if (!string.IsNullOrEmpty(chunk.FactId))
+                payload[PayloadFields.FactId] = chunk.FactId;
+
+            if (!string.IsNullOrEmpty(chunk.ClaimId))
+                payload[PayloadFields.ClaimId] = chunk.ClaimId;
+
+            // Khóa mở DÙNG ĐỂ LỌC, cùng quy ước "không ghi khi null" với stage: nhánh "rỗng" của bộ lọc khóa giữ
+            // mọi dòng không gắn khóa, nên một trường rỗng ghi bừa sẽ biến dòng tự do thành dòng bị khóa.
+            if (!string.IsNullOrEmpty(chunk.UnlockKey))
+                payload[PayloadFields.UnlockKey] = chunk.UnlockKey;
 
             Copy(chunk.Metadata, FrontMatterFields.Kind, payload, PayloadFields.Kind);
             Copy(chunk.Metadata, FrontMatterFields.Scene, payload, PayloadFields.Scene);

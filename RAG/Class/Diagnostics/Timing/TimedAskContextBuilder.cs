@@ -24,9 +24,10 @@ namespace RAG.Class.Diagnostics.Timing
                                            float[] questionEmbedding,
                                            int topK,
                                            string? stage = null,
+                                           ConversationHistory? history = null,
                                            CancellationToken cancellationToken = default) =>
             _latency.TrackAsync(
                 LatencyStages.ContextBuild,
-                () => _inner.BuildAsync(npcName, question, questionEmbedding, topK, stage, cancellationToken));
+                () => _inner.BuildAsync(npcName, question, questionEmbedding, topK, stage, history, cancellationToken));
     }
 }

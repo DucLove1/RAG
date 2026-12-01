@@ -21,10 +21,16 @@ namespace RAG.Interface
     /// từ <paramref name="Metadata"/> của cả file — đây là lý do nó là tham số riêng chứ không
     /// nằm trong front matter. <c>null</c> nghĩa là đoạn luôn hiển thị.
     /// </param>
+    /// <param name="FactId">Mã sự thật của riêng ĐOẠN này (từ <see cref="TextSegment.FactId"/>); <c>null</c> khi không gắn.</param>
+    /// <param name="ClaimId">Mã lời đồn hoặc nhận định của riêng ĐOẠN này (từ <see cref="TextSegment.ClaimId"/>); <c>null</c> khi không gắn.</param>
+    /// <param name="UnlockKey">Khóa mở của riêng ĐOẠN này (từ <see cref="TextSegment.UnlockKey"/>); <c>null</c> khi không gắn.</param>
     public sealed record DocumentChunk(string NpcNames,
                                        string Text,
                                        string? Source,
                                        string? ChunkCode,
                                        IReadOnlyDictionary<string, string> Metadata,
-                                       string? Stage = null);
+                                       string? Stage = null,
+                                       string? FactId = null,
+                                       string? ClaimId = null,
+                                       string? UnlockKey = null);
 }
